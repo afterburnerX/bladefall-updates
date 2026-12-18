@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "version_code": 5,
-  "notes": "Auto Fuse in the Forge: choose SAME TYPE (best stats with best stats of the same item) or BEST OUTCOME, and fuse up to Uncommon or Rare. Rare items can no longer be fused. Version 1.3.0.",
+  "version": "1.4.0",
+  "version_code": 6,
+  "notes": "New: Forge sections (All, Weapons, Armor & Items). New: RPG Worn Equipment paper-doll with 6 armor slots (body, helmet, gloves, pants, boots, necklace), each with its own stats. Auto fuse follows the active section.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "155b65db1aa8366c3e1ae927a5d3ed5f51388fa787c45c97fd1edc9a6c3a4c4c",
+  "apk_sha256": "10b5ac972a07ba008657b8b305162a12c434e4b3e553754a41bf48146f6d61de",
   "web_url": "./"
 }
