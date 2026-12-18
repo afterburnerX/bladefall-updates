@@ -1,4 +1,4 @@
-# Petal Lake 0.12.0
+# Petal Lake 0.12.1
 
 [Android ARM64 test build](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-arm64.apk) · [Older gameplay preview](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-preview.mp4)
 
@@ -18,4 +18,4 @@ Drag left to move and right to orbit and tilt. Pinch outside the action buttons 
 
 Use Settings → Check for updates, the Updates button on older versions, or install the debug build above. Earlier Petal Lake harvest rewards move to the ranger slot. The separate Bladefall app keeps its own saves. The video switches classes and locations to demonstrate the different modes.
 
-SHA-256 f972af57baa017eb03a74448f5d6522c13fa00c2e83260521c5105f96c215ae6
+SHA-256 6bbc4446d8f47570aaed0c528ea9d58e1976aa28956cdcfa8c2051331ce10e2d
