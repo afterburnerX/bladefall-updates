@@ -2,7 +2,7 @@
   "version": "1.9.1",
   "version_code": 13,
   "notes": "All ten weapons have new attack effects! See petal slashes, spinning stars, lightning strikes and more in combat. Tap any weapon in Mastery to preview its animation.",
-  "apk_url": "Bladefall.apk",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/b1f2e3ee54256dbb75c40c7104e906272920ce66/Bladefall.apk",
   "apk_sha256": "a001499545aadcce5b4b5f29e35a40369e9649ba33db3e71609c86428864d887",
   "web_url": "./"
 }
