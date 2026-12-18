@@ -1,11 +1,11 @@
-# Bladefall • Petal Lake
+# Petal Lake 0.2.0
 
-[Download the standalone Android test APK](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-arm64.apk) · [Watch the walkthrough](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-preview.mp4)
+[Download the Android ARM64 test build](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-arm64.apk) · [Watch gameplay](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-preview.mp4)
 
-![Petal Lake on Android](Petal-Lake.png)
+![A sword strike in Petal Lake](Petal-Lake.png)
 
-This independent exploration demo uses ARM64 and the Godot mobile renderer. It installs as Petal Lake (`com.bladefall.petallake`) with a debug signature. It does not access Bladefall's saves or updater.
+Explore four lakes, three marshes and a river. Find five shrine gates in any order. Water slows movement. Drag on the left to walk and on the right to orbit. Tap DASH to burst forward and chain SLASH to practice a three-hit combo on wandering spirits.
 
-Drag on the left to move, drag on the right to turn the camera and tap Dash to sprint. Visit all five shrines in any order. The compass points to the nearest unlit shrine. Combat and progression are outside this test.
+Install this debug-signed APK manually over 0.1. Future builds can be checked through UPDATES. This prototype installs separately from Bladefall and has its own update feed.
 
-APK SHA-256 `935b13144a8cd9916b39cd015cb774a36158adb39fe9db0bfc24c43f69aead71`
+APK SHA-256 `f0fd58317322e8b2e930fc526185f0dbbb773f2c2314bda31d74f09bace57934`
