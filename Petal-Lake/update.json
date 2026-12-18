@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.11.0",
-  "code": 14,
-  "sha256": "290b2fce81585e0a5ca53715977e4c88889143c0a420e6db902faf369c919c7e",
-  "size": 41281429,
-  "notes": "Four new worlds, open wave maps, numeric HP, elite and boss bars, and faster pursuit. First update from before 0.9.2 resets weapons and weapon training.",
-  "commit": "0675a3af5f8a9a4bc397bbe6123d39ddf6aaecec"
+  "version": "0.12.0",
+  "code": 15,
+  "sha256": "f972af57baa017eb03a74448f5d6522c13fa00c2e83260521c5105f96c215ae6",
+  "size": 41930076,
+  "notes": "Explore Petal Lake and Bellwater Forest in Play, Arena and five-stage expeditions. Updating from before 0.9.2 resets weapons and weapon training.",
+  "commit": "909860f58e01e268106817ef4edbe65b6c171fcf"
 }
