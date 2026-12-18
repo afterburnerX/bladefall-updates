@@ -1,13 +1,15 @@
-# Petal Lake 0.4.0
+# Petal Lake 0.6.0
 
-[Android ARM64 test build](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-arm64.apk) · [Gameplay](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-preview.mp4)
+[Download for Android ARM64](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-arm64.apk) · [Gameplay preview](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-preview.mp4)
 
-![Diagonal strike](Petal-Lake.png)
+![Live Festival lobby in Bellwater Vale](Petal-Lake.png)
 
-Hold SLASH for a descending cut, rising return and steep finisher. Dry ground stays at full speed throughout the marsh. Shallows start at 82% movement speed. Deep lake water slows you to 44% and deep marsh water to 36%. Look for cattails, lilies, shells and rocks along the shores.
+Choose Play to explore Bellwater Vale, or use Maps to visit Petal Lake. The cog returns you to the live lobby. Resume continues the current run. Switching maps resets local shrines and harvest sites while keeping your coins, embers and best sword tier.
 
-Hold SLASH to harvest grass and rocks. Light three shrines in one outing to unlock level 4 (Epic) and fell trees. Repeat hits within 0.92 seconds deal bonus damage. Coins, embers and the highest unlocked sword tier persist locally. The preview stages the Epic unlock to show both sides of the tree requirement.
+Drag left to move and right to orbit. Hold the crossed swords for a three-hit combo. While stationary, the samurai can turn toward an enemy behind you if there is no target in front. Steer to direct your next swing or dash. The preview stages a spirit encounter to show the camera angles.
 
-Use UPDATES in Petal Lake 0.2.0 or later, or install the debug APK manually. This prototype has its own update channel and installs separately from Bladefall.
+Light three shrines in one outing to unlock Epic and cut trees. Grass and rocks can be harvested immediately.
 
-SHA-256 5ee11f768d803bfcc43456ef70d8c345958aed85e49072809b4393a7e6b05a4f
+Use Updates on older versions or Settings → Check for updates on 0.6.0. This Android debug build installs separately from Bladefall.
+
+SHA-256 ae2e0c02fc912c39d2b710bbf35f43d0d3cd088f61d13877accd46e29d75c783
