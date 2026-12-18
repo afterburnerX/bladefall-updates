@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "version_code": 8,
-  "notes": "UI redesign: gold-on-navy style on every screen (Hub, Forge, Worn Equipment, Drop Rates & Arsenal, Guide, Pause, Results, Boons, updater) and a gold frame/glow HUD. New hub emblem, brighter moon, lantern glow and sakura petals. All controls and functions stay the same.",
+  "version": "1.6.0",
+  "version_code": 9,
+  "notes": "v1.6.0: New hub art and menu. Painted night-temple backdrop, gold BLADEFALL logo, dragon ornament on ENTER ARENA, ornate gold frames and buttons on every screen, gold line icons, LOADOUT & SLOTS, DAILY BOUNTIES, SETTINGS panel, UI SCALE chip.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "3c63ce4abfefece72348d74f6204d7e5c13de1b204ff491184a3f58604ec3aa3",
+  "apk_sha256": "0a34fa4e7d4743ad740f68157c3bf03984634f88a8cf14f560d4a8e85481108d",
   "web_url": "./"
 }
