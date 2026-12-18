@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "version_code": 13,
-  "notes": "All ten weapons have new attack effects! See petal slashes, spinning stars, lightning strikes and more in combat. Tap any weapon in Mastery to preview its animation.",
-  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/b1f2e3ee54256dbb75c40c7104e906272920ce66/Bladefall.apk",
-  "apk_sha256": "a001499545aadcce5b4b5f29e35a40369e9649ba33db3e71609c86428864d887",
+  "version": "1.9.2",
+  "version_code": 14,
+  "notes": "Faster future Android downloads, a live speed display and better handling of interrupted updates. Includes Twilight Camp and all ten weapon effects. This download still uses your installed version's updater.",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/42a9412c288c1ee3226b3f3499a5ee671832420f/Bladefall.apk",
+  "apk_sha256": "9aff4df29c382851a7a5ac511fe3f22fcd8da3d059cec7e3360ecbc53b6daee7",
   "web_url": "./"
 }
