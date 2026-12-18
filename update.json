@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "version_code": 9,
-  "notes": "v1.6.0: New hub art and menu. Painted night-temple backdrop, gold BLADEFALL logo, dragon ornament on ENTER ARENA, ornate gold frames and buttons on every screen, gold line icons, LOADOUT & SLOTS, DAILY BOUNTIES, SETTINGS panel, UI SCALE chip.",
+  "version": "1.7.0",
+  "version_code": 10,
+  "notes": "v1.7.0: New Worn Equipment and Forge pages with generated hero and spirit anvil art, new fonts (Cinzel Decorative, Cinzel, Bebas Neue, Inter, Space Grotesk), and a currency system: sell spare items for gold, destroy them for soul embers.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "0a34fa4e7d4743ad740f68157c3bf03984634f88a8cf14f560d4a8e85481108d",
+  "apk_sha256": "795d29ac91b334b2b5108323d61bc920d8b8133634c460986ce9b0841377f118",
   "web_url": "./"
 }
