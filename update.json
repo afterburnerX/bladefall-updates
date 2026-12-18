@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
-  "version_code": 11,
-  "notes": "Weapon Mastery is here! Train all ten weapons, choose Power, Technique or Focus in the new workshop, and unleash distinct Limit Breaks with a separate charged button. Your mastery carries over between runs.",
+  "version": "1.9.0",
+  "version_code": 12,
+  "notes": "Welcome to Twilight Camp! Explore the new pixel-art home screen, red-scarf ninja and firelit forge. Switch between Play, Gear, Forge and Mastery from the bottom bar. Tap the gear icon for settings, guides and update checks.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "baa044167c55e25bc268a9f89d9c9ea26121e56ba10946abf2749e545e9b0eaa",
+  "apk_sha256": "a15231c44019bfce46b1d62a3e88b2ea56c59dc5988b19464b50f579a6f44231",
   "web_url": "./"
 }
