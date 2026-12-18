@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.4.0",
-  "code": 4,
-  "commit": "ec9594e9d35bcf1efdaf7655e5b510905f792f4c",
-  "sha256": "5ee11f768d803bfcc43456ef70d8c345958aed85e49072809b4393a7e6b05a4f",
-  "size": 39075237,
-  "notes": "Hold Slash to harvest grass and rocks. Light three shrines for an Epic blade to cut trees. Higher tiers yield more coins. Dry marsh ground stays at full speed."
+  "version": "0.6.0",
+  "code": 6,
+  "commit": "65e9384ffc9ab6e5c39d29123d42965dd025ecfb",
+  "sha256": "ae2e0c02fc912c39d2b710bbf35f43d0d3cd088f61d13877accd46e29d75c783",
+  "size": 41404091,
+  "notes": "Explore Bellwater Vale from a live Festival lobby. Turn, dash and slash in every direction. Stand still to face a foe behind you when the way ahead is clear."
 }
