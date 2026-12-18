@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "version_code": 17,
-  "notes": "Diagonal hero movement, 30 animated foes, brighter high ground and shaded cliffs. Enhanced field art and music download separately. Check progress in Camp Settings and enter a new run to use the latest files.",
-  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/0b239ed9f4edfeb51262dbcebc659ba78ff689f4/Bladefall.apk",
-  "apk_sha256": "53db60e93a7a3a57750edd2db695ce5039674cc00ecb36bcd686bdffd094aabc",
+  "version": "2.1.1",
+  "version_code": 18,
+  "notes": "Weapons now follow the hero's hands as they run, dash and attack. Twin Fangs uses both hands and Kite Bow now has a bow. Long armor bonuses fit on the pause screen.",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/fbc9191a7554e7e2d4ab92ca1dd7cd7030f37baa/Bladefall.apk",
+  "apk_sha256": "18d48eb2b2331cc2ce6ac878e9633fc6bce40746a7b5c66f1fb60622ac95551c",
   "web_url": "./"
 }
