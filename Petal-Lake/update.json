@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.9.2",
-  "code": 12,
-  "sha256": "afe5233c52678d462a309ecfcaa22a33b23278ff20b9c85ee1a0b6380b9c2392",
-  "size": 41720373,
-  "notes": "One-time reset per save removes weapons and weapon training. Armor returns to your bag. Coins, embers and class mastery stay. Start with fists and find gear in battle.",
-  "commit": "9a465ecb4d585adfb913bf5895de76b8d23c6629"
+  "version": "0.10.0",
+  "code": 13,
+  "sha256": "d4648cacc1ca6cacf3a813fda978e40e15c6a89cbae4c8acb08f7013f9a7fe9f",
+  "size": 41811044,
+  "notes": "Lantern Festival home, 20 rebuilt stages, refreshed lakes and arenas, and steadier terrain during combat. First update from before 0.9.2 resets weapons and weapon training.",
+  "commit": "4e0e4c9422da50a2aef6b64ae457f56013907c8c"
 }
