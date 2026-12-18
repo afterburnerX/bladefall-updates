@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.7.1",
-  "code": 8,
-  "commit": "9158dd2344dde143e91d2a2f05e4775dfdb91027",
-  "sha256": "395bba3b2f35de4bc2102405d07301abff605220a80a37e3a921b4e1006d30b5",
-  "size": 41813546,
-  "notes": "Holding attack keeps your walking stride. Damage feedback now stays on the health panel. Steering into hits reduces knockback."
+  "version": "0.8.0",
+  "code": 9,
+  "commit": "6ae9fc7626923f8ae20a4ab97af9d612dec05a15",
+  "sha256": "cb8acfad93fa8854aaf5675bb54993103d4d1e3631c134813e95450d0232b206",
+  "size": 41924839,
+  "notes": "Explore 20 elevated maps and meet 60 animated enemies. Portals open at 10 minutes. Survive five 15-minute stages to cash out. Watch for elite and boss warnings. Chests now have depth and the forge improves power without raising rarity."
 }
