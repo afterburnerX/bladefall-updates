@@ -1,8 +1,8 @@
 {
-  "version": "2.1.1",
-  "version_code": 18,
-  "notes": "Weapons now follow the hero's hands as they run, dash and attack. Twin Fangs uses both hands and Kite Bow now has a bow. Long armor bonuses fit on the pause screen.",
-  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/fbc9191a7554e7e2d4ab92ca1dd7cd7030f37baa/Bladefall.apk",
-  "apk_sha256": "18d48eb2b2331cc2ce6ac878e9633fc6bce40746a7b5c66f1fb60622ac95551c",
+  "version": "2.2.0",
+  "version_code": 19,
+  "notes": "Visit the autumn village, explore previewed fields and try the new class equipment. All 13 weapons have six glowing rarity designs. Swings, shots and impacts now share the same timing.",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/db19cf2f44017f77eae74d9e15ef65a793e1cd9a/Bladefall.apk",
+  "apk_sha256": "b71a6d1656312e7becf1985a00c67d06012cc4d5ac5a7eba85a63a8f8ecffba7",
   "web_url": "./"
 }
