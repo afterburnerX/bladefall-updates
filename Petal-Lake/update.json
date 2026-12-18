@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.2.0",
-  "code": 2,
-  "commit": "a2bc10a7af031e68d3e19687a2d2ba1220fb3048",
-  "sha256": "f0fd58317322e8b2e930fc526185f0dbbb773f2c2314bda31d74f09bace57934",
-  "size": 41066721,
-  "notes": "Explore four lakes and three marshes, wade across the river and test three-hit sword combos on wandering spirits."
+  "version": "0.3.0",
+  "code": 3,
+  "commit": "04206ac5d71a08e33ceb9ccd95a18006e164b6eb",
+  "sha256": "d824263e728d7a06beae50c70595eb8c10c4f7e529e18c10656a2f2c2b1bb824",
+  "size": 39028828,
+  "notes": "Chain diagonal sword strikes. Cross dry marsh grass at full speed. Wade through new depth-shaded water with shells, rocks and reeds."
 }
