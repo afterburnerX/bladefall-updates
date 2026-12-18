@@ -1,8 +1,8 @@
 {
-  "version": "1.9.0",
-  "version_code": 12,
-  "notes": "Welcome to Twilight Camp! Explore the new pixel-art home screen, red-scarf ninja and firelit forge. Switch between Play, Gear, Forge and Mastery from the bottom bar. Tap the gear icon for settings, guides and update checks.",
+  "version": "1.9.1",
+  "version_code": 13,
+  "notes": "All ten weapons have new attack effects! See petal slashes, spinning stars, lightning strikes and more in combat. Tap any weapon in Mastery to preview its animation.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "a15231c44019bfce46b1d62a3e88b2ea56c59dc5988b19464b50f579a6f44231",
+  "apk_sha256": "a001499545aadcce5b4b5f29e35a40369e9649ba33db3e71609c86428864d887",
   "web_url": "./"
 }
