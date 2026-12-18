@@ -1,8 +1,8 @@
 {
-  "version": "1.9.2",
-  "version_code": 14,
-  "notes": "Faster future Android downloads, a live speed display and better handling of interrupted updates. Includes Twilight Camp and all ten weapon effects. This download still uses your installed version's updater.",
-  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/42a9412c288c1ee3226b3f3499a5ee671832420f/Bladefall.apk",
-  "apk_sha256": "9aff4df29c382851a7a5ac511fe3f22fcd8da3d059cec7e3360ecbc53b6daee7",
+  "version": "2.0.0",
+  "version_code": 15,
+  "notes": "Choose Samurai, Knight or Mage at camp. Explore three new worlds with animated scenery, breakable supplies and hidden soul embers. Light four shrines to summon the Oni. Weapons and fusion now follow class, and armor stays shared.",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/5f899da8ef21a3574df1d0287d0920eff2d0c202/Bladefall.apk",
+  "apk_sha256": "a3c8c1f55f42209b5ac3e2aad4464d414ecde322b3c3d2f2882252040d986992",
   "web_url": "./"
 }
