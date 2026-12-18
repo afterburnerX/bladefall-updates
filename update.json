@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
-  "version_code": 20,
-  "notes": "Explore five fixed maps in each of four worlds. A jade portal opens nearby after 4:30. The village now has separate Samurai, Knight and Mage saves. Your previous class keeps the shared wallet and armor.",
-  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/db98559861346f6dc66b3ff31652a041f6f37d15/Bladefall.apk",
-  "apk_sha256": "a7bbe33a6a3616b5d0578041d7a382905cb15441436f4e2f894fcddcba1c88e9",
+  "version": "2.4.0",
+  "version_code": 21,
+  "notes": "Train six mastery trees per class with Soul Embers. Rank 15 unlocks a signature skill. Weapon mastery levels convert to up to 60 embers per slot. Upgrade costs rise 32% per rank, rounded up. Spare gear yields less gold and fewer embers.",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/1c0b268d4cf518c94c0b86b1c34b1441267595f1/Bladefall.apk",
+  "apk_sha256": "06bc968ccfbee664d3bcc2e25af521024a1fc2fc7dc3f72f52933adb3fe1c555",
   "web_url": "./"
 }
