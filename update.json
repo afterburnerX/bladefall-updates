@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "version_code": 2,
+  "notes": "First build with the update checker: checks update.json on start, downloads the new build and starts the installer.",
+  "apk_url": "Bladefall.apk",
+  "apk_sha256": "532bb064ba2e77b8c4908742ddcc2f628a19794daf0a4ab15319fdd7e0ec54df",
+  "web_url": "./"
+}
