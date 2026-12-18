@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "version_code": 6,
-  "notes": "New: Forge sections (All, Weapons, Armor & Items). New: RPG Worn Equipment paper-doll with 6 armor slots (body, helmet, gloves, pants, boots, necklace), each with its own stats. Auto fuse follows the active section.",
+  "version": "1.4.1",
+  "version_code": 7,
+  "notes": "Fuse Rare and rarer items: Rare 76%, Epic 58%, Legendary 42% base chance. Only Mythic items cannot fuse. AUTO FUSE MAX now cycles Uncommon, Rare, Epic, Legendary and Mythic.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "10b5ac972a07ba008657b8b305162a12c434e4b3e553754a41bf48146f6d61de",
+  "apk_sha256": "e55f978207f387e589ad29fafab3f6a2797ccb96e65589d5862f48fe19d3f66d",
   "web_url": "./"
 }
