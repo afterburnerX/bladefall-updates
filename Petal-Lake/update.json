@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.3.0",
-  "code": 3,
-  "commit": "04206ac5d71a08e33ceb9ccd95a18006e164b6eb",
-  "sha256": "d824263e728d7a06beae50c70595eb8c10c4f7e529e18c10656a2f2c2b1bb824",
-  "size": 39028828,
-  "notes": "Chain diagonal sword strikes. Cross dry marsh grass at full speed. Wade through new depth-shaded water with shells, rocks and reeds."
+  "version": "0.4.0",
+  "code": 4,
+  "commit": "ec9594e9d35bcf1efdaf7655e5b510905f792f4c",
+  "sha256": "5ee11f768d803bfcc43456ef70d8c345958aed85e49072809b4393a7e6b05a4f",
+  "size": 39075237,
+  "notes": "Hold Slash to harvest grass and rocks. Light three shrines for an Epic blade to cut trees. Higher tiers yield more coins. Dry marsh ground stays at full speed."
 }
