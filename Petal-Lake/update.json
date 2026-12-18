@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.6.0",
-  "code": 6,
-  "commit": "65e9384ffc9ab6e5c39d29123d42965dd025ecfb",
-  "sha256": "ae2e0c02fc912c39d2b710bbf35f43d0d3cd088f61d13877accd46e29d75c783",
-  "size": 41404091,
-  "notes": "Explore Bellwater Vale from a live Festival lobby. Turn, dash and slash in every direction. Stand still to face a foe behind you when the way ahead is clear."
+  "version": "0.7.0",
+  "code": 7,
+  "commit": "3283acf23b98864a692e2633b68c8260533577ad",
+  "sha256": "8cb22d133ad62ce2e632d5238a1976d9eaa50e526ba95e64519f218f8328572e",
+  "size": 41813546,
+  "notes": "Three sprite classes, 20 3D field layouts, gear, forging and mastery. Drag to orbit and tilt. Pinch to zoom. Start a run from Worlds or Arena in the Festival lobby."
 }
