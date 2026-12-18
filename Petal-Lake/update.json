@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.8.0",
-  "code": 9,
-  "commit": "6ae9fc7626923f8ae20a4ab97af9d612dec05a15",
-  "sha256": "cb8acfad93fa8854aaf5675bb54993103d4d1e3631c134813e95450d0232b206",
-  "size": 41924839,
-  "notes": "Explore 20 elevated maps and meet 60 animated enemies. Portals open at 10 minutes. Survive five 15-minute stages to cash out. Watch for elite and boss warnings. Chests now have depth and the forge improves power without raising rarity."
+  "version": "0.9.0",
+  "code": 10,
+  "commit": "8f9f60c60e86755120e722cdb24a5a0fbf0ff1b2",
+  "sha256": "5ca72b63044fb411563c4ed6d2028b297f401a12910850e416d4ab937e04c968",
+  "size": 41716277,
+  "notes": "Three classes, twelve weapons, 3D attacks and ground drops. Choose a look in Classes. Train an equipped weapon in Gear. Lodestone draws in coins and embers. Far Sight extends ranged attacks."
 }
