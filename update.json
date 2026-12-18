@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "version_code": 10,
-  "notes": "v1.7.0: New Worn Equipment and Forge pages with generated hero and spirit anvil art, new fonts (Cinzel Decorative, Cinzel, Bebas Neue, Inter, Space Grotesk), and a currency system: sell spare items for gold, destroy them for soul embers.",
+  "version": "1.8.0",
+  "version_code": 11,
+  "notes": "Weapon Mastery is here! Train all ten weapons, choose Power, Technique or Focus in the new workshop, and unleash distinct Limit Breaks with a separate charged button. Your mastery carries over between runs.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "795d29ac91b334b2b5108323d61bc920d8b8133634c460986ce9b0841377f118",
+  "apk_sha256": "baa044167c55e25bc268a9f89d9c9ea26121e56ba10946abf2749e545e9b0eaa",
   "web_url": "./"
 }
