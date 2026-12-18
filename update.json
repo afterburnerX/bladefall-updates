@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
-  "version_code": 19,
-  "notes": "Visit the autumn village, explore previewed fields and try the new class equipment. All 13 weapons have six glowing rarity designs. Swings, shots and impacts now share the same timing.",
-  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/db19cf2f44017f77eae74d9e15ef65a793e1cd9a/Bladefall.apk",
-  "apk_sha256": "b71a6d1656312e7becf1985a00c67d06012cc4d5ac5a7eba85a63a8f8ecffba7",
+  "version": "2.3.0",
+  "version_code": 20,
+  "notes": "Explore five fixed maps in each of four worlds. A jade portal opens nearby after 4:30. The village now has separate Samurai, Knight and Mage saves. Your previous class keeps the shared wallet and armor.",
+  "apk_url": "https://raw.githubusercontent.com/afterburnerX/bladefall-updates/db98559861346f6dc66b3ff31652a041f6f37d15/Bladefall.apk",
+  "apk_sha256": "a7bbe33a6a3616b5d0578041d7a382905cb15441436f4e2f894fcddcba1c88e9",
   "web_url": "./"
 }
