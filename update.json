@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "version_code": 7,
-  "notes": "Fuse Rare and rarer items: Rare 76%, Epic 58%, Legendary 42% base chance. Only Mythic items cannot fuse. AUTO FUSE MAX now cycles Uncommon, Rare, Epic, Legendary and Mythic.",
+  "version": "1.5.0",
+  "version_code": 8,
+  "notes": "UI redesign: gold-on-navy style on every screen (Hub, Forge, Worn Equipment, Drop Rates & Arsenal, Guide, Pause, Results, Boons, updater) and a gold frame/glow HUD. New hub emblem, brighter moon, lantern glow and sakura petals. All controls and functions stay the same.",
   "apk_url": "Bladefall.apk",
-  "apk_sha256": "e55f978207f387e589ad29fafab3f6a2797ccb96e65589d5862f48fe19d3f66d",
+  "apk_sha256": "3c63ce4abfefece72348d74f6204d7e5c13de1b204ff491184a3f58604ec3aa3",
   "web_url": "./"
 }
