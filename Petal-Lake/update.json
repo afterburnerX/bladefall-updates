@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.12.1",
-  "code": 16,
-  "sha256": "6bbc4446d8f47570aaed0c528ea9d58e1976aa28956cdcfa8c2051331ce10e2d",
-  "size": 41930076,
-  "notes": "Trees stay visible during hits. Standing still keeps the camera steady in combat. Updating from before 0.9.2 resets weapons and weapon training.",
-  "commit": "9b1126ad075f3e1a1e789cc75533ffcec501041e"
+  "version": "0.13.0",
+  "code": 17,
+  "sha256": "b158bd51b29c87d475cb568c8292a85ba0bd844b82e8e719b578d994ee697629",
+  "size": 41799969,
+  "notes": "Explore Lantern Marsh, Cinder Caldera and Frostglass Peak. Water slows, lava burns, ice slides. No fog. Updating from before 0.9.2 resets weapons and weapon training.",
+  "commit": "eadcba8ce0239fa7806872522678ae752c06ed48"
 }
