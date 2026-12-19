@@ -1,4 +1,4 @@
-# Petal Lake 0.15.0
+# Petal Lake 0.15.1
 
 [Android ARM64 test build](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-arm64.apk) · [Older gameplay preview](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/petal-lake/Petal-Lake/Petal-Lake-preview.mp4)
 
@@ -22,7 +22,7 @@ Your permanent payout includes collected loot plus a bonus for kills and progres
 
 ### Lagoon controls
 
-Tap your portrait for gear, or tap the minimap for the full map. In Controls, select Orchid Fan, Jade Split or Skyline Bar. You can also swap hands, enlarge buttons and toggle labels and counters.
+Tap your portrait for gear, or tap the minimap for the full map. Use the map filters and zoom, or preview your class weapons in Gear without changing your loadout. In Controls, select Orchid Fan, Jade Split or Skyline Bar. You can also swap hands, enlarge buttons and toggle labels and counters.
 
 Weather changes every five minutes of active play. A new outing or run starts with mild conditions. Watch the countdown and dodge marked areas when storms arrive. Lightning spreads farther over marsh water. Hail slows you, and falling volcanic rocks leave burning ground. Enemies can also take damage from weather.
 
@@ -30,4 +30,4 @@ Drag left to move and right to orbit and tilt. Pinch outside the action buttons 
 
 Use Settings → Check for updates, the Updates button on older versions, or install the debug build above. Earlier Petal Lake harvest rewards move to the ranger slot. The separate Bladefall app keeps its own saves. The video switches classes and locations to demonstrate the different modes.
 
-SHA-256 60d514b8f5c96d3bb7371a505bb27dd02c4fe5bcb22b1a89ec4a76ac63023840
+SHA-256 e3d6f10aaad02351ed7e53a0321dc720ea9ecf80878458153b23d3cf7f4e0ebc

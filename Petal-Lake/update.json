@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.15.0",
-  "code": 19,
-  "sha256": "60d514b8f5c96d3bb7371a505bb27dd02c4fe5bcb22b1a89ec4a76ac63023840",
-  "size": 41907094,
-  "notes": "Earn Run Shards from kills. Choose one upgrade per crystal. New crystals appear elsewhere after 30–50 seconds if affordable. Earn bonus coins and embers after runs. Tap the Lagoon portrait or minimap for gear and controls.",
-  "commit": "6268a89dfa7e790d8d53712c522b6f65f6dc2fec"
+  "version": "0.15.1",
+  "code": 20,
+  "sha256": "e3d6f10aaad02351ed7e53a0321dc720ea9ecf80878458153b23d3cf7f4e0ebc",
+  "size": 41923672,
+  "notes": "New Lagoon HUD and touch settings. Tap your portrait to preview weapons and mastery. Tap the minimap to zoom or filter markers.",
+  "commit": "f87b268b79ed1b76a9d2b5d2fe4ce42244a26a8f"
 }
