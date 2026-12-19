@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.15.1",
-  "code": 20,
-  "sha256": "e3d6f10aaad02351ed7e53a0321dc720ea9ecf80878458153b23d3cf7f4e0ebc",
-  "size": 41923672,
-  "notes": "New Lagoon HUD and touch settings. Tap your portrait to preview weapons and mastery. Tap the minimap to zoom or filter markers.",
-  "commit": "f87b268b79ed1b76a9d2b5d2fe4ce42244a26a8f"
+  "version": "0.16.0",
+  "code": 21,
+  "sha256": "2851f983cc34750f006dc6d2a4ebaac566d6ca8871f271e865f14468821587a9",
+  "size": 41794377,
+  "notes": "Orbit Glass menus, HUD and touch settings. Equip one weapon, full-body armor and a helmet. Older gloves, pants and boots become full armor. Accessories become helmets. Item rarity, power and forge bonuses carry over.",
+  "commit": "ce909946537584328923d27265f8ff4937a139d6"
 }
