@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.14.0",
-  "code": 18,
-  "sha256": "2e5d1f4a4d07953105d3aa378c9cfcfafee7ff29025ec6061da8b1e22c9b717a",
-  "size": 41812390,
-  "notes": "Weather changes every 5 minutes on all five maps. Dodge storm markers or lure enemies into them. Updating from before 0.9.2 resets weapons and weapon training.",
-  "commit": "dad80de225fd1497d8b96e18fc35fb2236c4d202"
+  "version": "0.15.0",
+  "code": 19,
+  "sha256": "60d514b8f5c96d3bb7371a505bb27dd02c4fe5bcb22b1a89ec4a76ac63023840",
+  "size": 41907094,
+  "notes": "Earn Run Shards from kills. Choose one upgrade per crystal. New crystals appear elsewhere after 30–50 seconds if affordable. Earn bonus coins and embers after runs. Tap the Lagoon portrait or minimap for gear and controls.",
+  "commit": "6268a89dfa7e790d8d53712c522b6f65f6dc2fec"
 }
