@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.17.0",
-  "code": 22,
-  "sha256": "ecf7f55ccb5582a709d052f3e17f0c8d17aaa9641e86253d9b661e3b6f2ec002",
-  "size": 41456240,
-  "notes": "Star Crest Knights have smoother walking and smaller weapons aligned to their hands. Open Gear > Wardrobe to try Frostglass, Solar Crown and Void Bloom outfits and auras. Cosmetics leave combat stats unchanged.",
-  "commit": "0ec8e934c723ae672ce98d3173a1ef788fd69678"
+  "version": "0.18.0",
+  "code": 23,
+  "sha256": "c583e29e9d6c1eaa9b21d51e0c40dee45a6fc6233d3b2e85861846b0dae4b930",
+  "size": 40323749,
+  "notes": "Star Crest Ranger and Mage now have eight-direction walks, separate outfits and headgear, and updated Wardrobe looks. All 12 weapons have new 3D Blaze and Limit Break effects. Train weapons to level 3 for Blaze and level 6 for Limit Break.",
+  "commit": "b9b4e7c912217be58558366cfccd4c7cc71a8d1f"
 }
