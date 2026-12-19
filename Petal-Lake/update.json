@@ -1,9 +1,9 @@
 {
   "package": "com.bladefall.petallake",
-  "version": "0.16.0",
-  "code": 21,
-  "sha256": "2851f983cc34750f006dc6d2a4ebaac566d6ca8871f271e865f14468821587a9",
-  "size": 41794377,
-  "notes": "Orbit Glass menus, HUD and touch settings. Equip one weapon, full-body armor and a helmet. Older gloves, pants and boots become full armor. Accessories become helmets. Item rarity, power and forge bonuses carry over.",
-  "commit": "ce909946537584328923d27265f8ff4937a139d6"
+  "version": "0.17.0",
+  "code": 22,
+  "sha256": "ecf7f55ccb5582a709d052f3e17f0c8d17aaa9641e86253d9b661e3b6f2ec002",
+  "size": 41456240,
+  "notes": "Star Crest Knights have smoother walking and smaller weapons aligned to their hands. Open Gear > Wardrobe to try Frostglass, Solar Crown and Void Bloom outfits and auras. Cosmetics leave combat stats unchanged.",
+  "commit": "0ec8e934c723ae672ce98d3173a1ef788fd69678"
 }
