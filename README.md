@@ -1,4 +1,4 @@
-# Sunlit Vale 0.21.0
+# Sunlit Vale 0.22.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
@@ -6,9 +6,9 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 ## Starlight Field
 
-The freestanding arches, sunstones and their map objectives have been removed. Both entrance signs can be read up close.
+West Falls has new waterfall sprites, a larger swimming area and two flowing streams. Cross the new timber bridges to stay on the trails.
 
-Start and recover at South Gate in Bloomwater. The road back to town is closed for now. Follow the trail slightly left and north to the first timber bridge. Nine bridges cross the two streams. Starlight Field has five main bodies of water. Visit West Falls on the west edge of the field to find the large waterfall, ducklings, shore rabbits and koi. The other isolated pond is Lily Spring. Swim or wade away from the bridges.
+Start and recover at South Gate in Bloomwater. The road back to town is closed for now. Follow the trail slightly left and north to the first timber bridge. Eleven timber bridges cross the waterways. Starlight Field has five main bodies of water. West Falls has a tiered waterfall on its north bank, ducklings, shore rabbits and koi. The lake is almost three times its previous area. Follow drifting foam west and south toward the field edges. In the southeast part of the lake, bubbles rise over a submerged rock opening. It marks a future passage and does not yet lead to another level. Lily Spring remains a secluded pond. Swim or wade away from the bridges.
 
 Walk beside a carved stone at South Gate or at the north end of the field. Tap Read or the stone itself, or press E on desktop. Reading pauses combat. Tap again, press E or use Escape to close.
 
