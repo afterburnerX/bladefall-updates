@@ -1,14 +1,20 @@
-# Sunlit Vale 0.22.0
+# Sunlit Vale 0.23.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
+## Bellbloom
+
+From South Gate tap Enter Bellbloom, press T, or walk south through the arch. The town is safe. Walk with the pad or WASD and use the action at lower right or E when nearby. The guide (M) walks you along the streets. Steer to cancel. Return to the field through the north gate.
+
+Your home is the blue-roofed cottage with a gold star east of the gate. Stand at the door and choose Enter home. Inside, approach the blue chest to store or take one item at a time. The satchel starts with one Ember gel. Ember, Tide and Quake slimes add gel, pearls and stones respectively. The satchel and chest save locally on this device, including across restarts. Rest at the bed to refill HP and MP. Walk to the south mat and choose Back to town.
+
+Visit the fruit, bread, flower and apothecary stalls, waterwheel forge, training yard, fountain and festival host. Vendors and the trainer offer conversation. The cottage is the enterable interior in this playtest. Trading, training progression and festival gameplay are outside this map update.
+
 ## Starlight Field
 
-West Falls has new waterfall sprites, a larger swimming area and two flowing streams. Cross the new timber bridges to stay on the trails.
-
-Start and recover at South Gate in Bloomwater. The road back to town is closed for now. Follow the trail slightly left and north to the first timber bridge. Eleven timber bridges cross the waterways. Starlight Field has five main bodies of water. West Falls has a tiered waterfall on its north bank, ducklings, shore rabbits and koi. The lake is almost three times its previous area. Follow drifting foam west and south toward the field edges. In the southeast part of the lake, bubbles rise over a submerged rock opening. It marks a future passage and does not yet lead to another level. Lily Spring remains a secluded pond. Swim or wade away from the bridges.
+Start and recover at South Gate in Bloomwater. Follow the trail slightly left and north to the first timber bridge. Eleven timber bridges cross the waterways. Starlight Field has five main bodies of water. West Falls has a tiered waterfall on its north bank, ducklings, shore rabbits and koi. The lake is almost three times its previous area. Follow drifting foam west and south toward the field edges. In the southeast part of the lake, bubbles rise over a submerged rock opening. It marks a future passage and does not yet lead to another level. Lily Spring remains a secluded pond. Swim or wade away from the bridges.
 
 Walk beside a carved stone at South Gate or at the north end of the field. Tap Read or the stone itself, or press E on desktop. Reading pauses combat. Tap again, press E or use Escape to close.
 
@@ -32,4 +38,4 @@ Defeat five slimes with quick slashes or sweeps to ready Sky Vortex. Tap Ultra o
 
 Hold Slash or Space for 0.45 seconds until one MP segment turns gold. Release to sweep. Longer holds still perform a sweep. Quick slashes are free. Walk over blue crystals to refill one MP section each. There is no timed MP recovery.
 
-Use the left pad to move and push farther to run. Tap your outfit to change clothing. Use the map to find West Falls and the trail to Gloamwood. Progress resets on launch.
+Use the left pad to move and push farther to run. Tap your outfit to change clothing. Use the map to find West Falls and the trail to Gloamwood. Field position and combat state reset on launch.
