@@ -1,4 +1,4 @@
-# Sunlit Vale 0.17.0
+# Sunlit Vale 0.18.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
@@ -18,6 +18,8 @@ The MP bar has four sections. Hold Slash for 0.45 seconds until one section turn
 
 Drag the left pad to walk in eight directions. Push farther to run. Hold Slash and steer to walk slowly with the Blue Wind aura. Try a sweep on a berry bush. Tap the outfit name to cycle through three outfits. The sword is the only weapon in this build.
 
-Find nine sunstones with the map. Progress resets on launch.
+Lily Spring is beside the starting crossroads. Head east into the tall grass. A tap cuts a small wedge in front of you. The third combo hit and charged sweep cut a wide circle, leaving stubble until you restart. Cutting grass costs no extra MP and gives no Ultra charge.
+
+The minimap follows your position. Tap it or Map to pause and open the full chart. Tap again to close it, or use M on desktop. The white arrow shows your heading, teal diamonds mark sunstones and gold diamonds show awakened stones. The outfit selector is below the minimap.
 
 ![Blue Wind charge walk](Sunlit-Vale/Vale-Combat.gif)
