@@ -1,10 +1,18 @@
-# Sunlit Vale 0.29.0
+# Sunlit Vale 0.30.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.29.0
+## New in 0.30.0
+
+**Read each hit.** Ivory numbers show regular damage you deal. Gold numbers with **CRIT!** mark critical hits. Red numbers with a minus sign show damage you take. The bursts start at 80% opacity and fade as they rise. Larger hits show the full number with a thousands separator. When one swing hits several enemies, nearby numbers stack so you can read each hit.
+
+**Watch the monster's HP.** A thin bar appears during combat. It sits above the monster when you approach from below and under its feet when you approach from above. It stays on the same side when you are nearly level.
+
+**Try a critical hit.** Learn Keen edge and Finisher, then time three taps to land a gold 9 on the third swing. With Quickstep and Riposte, dodge just before impact and land a sword strike within two seconds to see another critical. Try these in Starlight Field II, where a fresh Blood enemy has 30 HP. A charged spin deals 25 in ivory. Criticals use the existing Mastery bonuses, so the update leaves damage and timing unchanged.
+
+## Combat and treasure
 
 **Enemies finish their attacks when wounded.** Hit a Blood Copperhorn during its warning and it will still charge. A Club Goblin still slams, and a Star Lantern still fires. Only defeating the attacker stops its attack with a sword hit. Field I enemies usually fall in one strike, so try this in Field II.
 
