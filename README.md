@@ -1,10 +1,14 @@
-# Sunlit Vale 0.9.0
+# Sunlit Vale 0.13.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-Defeat five slimes with quick slashes or sweeps to ready Sky Vortex. Tap Ultra or press F. The hero leaps, reaches skyward with his sword and spins back down. The ground wave hits every enemy in view when you activate Ultra, including those at the corners. The camera stays fixed. Ultra costs no MP, and only nearby bushes are cut. Bushes and vortex kills do not charge Ultra. Slimes hop toward you and fall in one hit. They do not damage you in this demo.
+Watch for the exclamation mark. Red Ember slimes pounce, blue Tide slimes shoot along a dotted line, and purple Quake slimes slam the marked area. Each hit costs one of five hearts. At zero hearts you return to the starting area with full health and keep your progress.
+
+Tap Dodge or press K to dash in the direction you are moving or facing. Time it just before impact to refresh Dodge as soon as the step ends. A regular dodge recharges in 1.15 seconds. Dodging costs no MP and is unavailable during an attack or charge.
+
+Defeat five slimes with slashes or sweeps to ready Sky Vortex. Tap Ultra or press F to unleash Solar Eclipse. The ground wave hits every enemy in view at activation. Ultra costs no MP. Bushes and Ultra kills do not charge it.
 
 The MP bar has four sections. Hold Slash for 0.45 seconds until one section turns gold, then release to spend it on a sweep. Quick slashes are free, even at zero MP. Walk over a blue crystal to refill one section. MP never refills on its own. Crystals stay on the ground when the bar is full. A collected crystal can return after 30 seconds once you are far enough away.
 
@@ -13,10 +17,3 @@ Drag the left pad to walk in eight directions. Push farther to run. Hold Slash a
 Find nine sunstones with the map. Progress resets on launch.
 
 ![Blue Wind charge walk](Sunlit-Vale/Vale-Combat.gif)
-
-
-
-
-
-
-
