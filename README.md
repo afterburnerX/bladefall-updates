@@ -1,12 +1,16 @@
-# Sunlit Vale 0.13.0
+# Sunlit Vale 0.15.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
+Tap Slash (Space or J) for an overhead cut. Tap again within 1 second of contact for a reverse slash. After that hit, you have 0.85 seconds to tap for an advancing spin. The countdown near Dodge shows the remaining time. You can queue one follow-up during recovery. Taps cost no MP. Hold Slash for 0.45 seconds and release to use the separate charged sweep.
+
+While injured, look for hearts after a kill. Ember slimes have a 3% chance to drop one, Tide slimes 5% and Quake slimes 7%. Walk close within 12 seconds to recover one heart.
+
 Watch for the exclamation mark. Red Ember slimes pounce, blue Tide slimes shoot along a dotted line, and purple Quake slimes slam the marked area. Each hit costs one of five hearts. At zero hearts you return to the starting area with full health and keep your progress.
 
-Tap Dodge or press K to dash in the direction you are moving or facing. Time it just before impact to refresh Dodge as soon as the step ends. A regular dodge recharges in 1.15 seconds. Dodging costs no MP and is unavailable during an attack or charge.
+Tap Dodge or press K to dash in the direction you are moving or facing. Time it just before impact to refresh Dodge as soon as the step ends. A regular dodge recharges in 1.15 seconds. Dodging costs no MP and can interrupt recovery after a combo hit. Release any held charge before dodging.
 
 Defeat five slimes with slashes or sweeps to ready Sky Vortex. Tap Ultra or press F to unleash Solar Eclipse. The ground wave hits every enemy in view at activation. Ultra costs no MP. Bushes and Ultra kills do not charge it.
 
