@@ -1,10 +1,10 @@
-# Sunlit Vale 0.16.0
+# Sunlit Vale 0.17.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-Tap Slash (Space or J) once, then wait for TAP 2 to reverse and TAP 3 to spin. Pressing during WAIT breaks the chain, even before impact. A late tap starts a new overhead cut. The follow-up windows open when the current swing finishes and close 1 second after the first impact or 0.85 seconds after the second. The bar above Dodge shows the time left. Taps are free. Hold Slash for 0.45 seconds from idle and release for the separate MP sweep.
+Tap Slash (Space or J), then tap on each gold flash. TAP 2 opens 0.55 seconds after the first strike starts. TAP 3 opens 0.65 seconds after the second starts. Both close at 1.05 seconds from the respective swing start. Pressing during WAIT breaks the chain. A late tap starts a new overhead cut. The bar above Dodge shows the time left. Taps are free. Hold Slash for 0.45 seconds from idle and release for the separate MP sweep.
 
 While injured, look for hearts after a kill. Ember slimes have a 3% chance to drop one, Tide slimes 5% and Quake slimes 7%. Walk close within 12 seconds to recover one heart.
 
