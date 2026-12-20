@@ -1,4 +1,4 @@
-# Sunlit Vale 0.23.0
+# Sunlit Vale 0.24.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
@@ -6,9 +6,15 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 ## Bellbloom
 
-From South Gate tap Enter Bellbloom, press T, or walk south through the arch. The town is safe. Walk with the pad or WASD and use the action at lower right or E when nearby. The guide (M) walks you along the streets. Steer to cancel. Return to the field through the north gate.
+From South Gate tap Enter Bellbloom, press T, or walk south through the arch. Bellbloom is safe. Explore the open square, market streets and practice yard with the pad or WASD. At the north arch choose Starlight Field to leave.
 
-Your home is the blue-roofed cottage with a gold star east of the gate. Stand at the door and choose Enter home. Inside, approach the blue chest to store or take one item at a time. The satchel starts with one Ember gel. Ember, Tide and Quake slimes add gel, pearls and stones respectively. The satchel and chest save locally on this device, including across restarts. Rest at the bed to refill HP and MP. Walk to the south mat and choose Back to town.
+Tap the upper-right minimap or press M. Tap a label or an open spot on the big map to mark it and return to play. Follow the gold arrow at the top. In Bellbloom it points to the next stretch of open road and adjusts when you turn. Tap X to clear it. The white arrow on the map is you. The home marker is turquoise. The separate Town guide (G) can walk you to a destination automatically. Steer to take over.
+
+Starlight Field also supports map pins. Its arrow gives the bearing to your destination. Choose your own crossings around streams, banks and trees. Markers are local to each map.
+
+Look for Nell by the gate, Pip around the orchard, Hob near the bakery, Bea west of the training yard and Wren by the spring. Walk close and tap Talk or press E. Close the conversation to continue.
+
+Your home is the blue-roofed cottage with a gold star east of the gate. Stand at the foot of the steps and choose Enter home. Inside, approach the blue chest to store or take one item at a time. The satchel starts with one Ember gel. Ember, Tide and Quake slimes add gel, pearls and stones respectively. The satchel and chest save locally on this device, including across restarts. Rest at the bed to refill HP and MP. Walk to the south mat and choose Back to town.
 
 Visit the fruit, bread, flower and apothecary stalls, waterwheel forge, training yard, fountain and festival host. Vendors and the trainer offer conversation. The cottage is the enterable interior in this playtest. Trading, training progression and festival gameplay are outside this map update.
 
@@ -24,7 +30,7 @@ You can attack, charge and dodge while wading. Keep moving into deeper water to 
 
 Head east from the central crossroads into the tall grass. A tap cuts a small wedge in front of you. The third combo hit and charged sweep cut a wide circle, leaving stubble until you restart. Cutting grass costs no extra MP and gives no Ultra charge.
 
-The minimap follows your position. Tap it or Map to pause and open the full chart. Tap again to close it, or use M on desktop. The white arrow shows your heading. The outfit selector is below the minimap.
+The minimap follows your position. Tap it or Map to pause and open the full chart. Tap a label or open ground to set a waypoint. Use Close to leave without setting a waypoint, or press M on desktop. The white arrow shows your heading. The outfit selector is below the minimap.
 
 Tap Slash (Space or J), then tap on each gold flash. TAP 2 opens 0.55 seconds after the first strike starts. TAP 3 opens 0.65 seconds after the second starts. Both close at 1.05 seconds from the respective swing start. Pressing during WAIT breaks the chain. A late tap starts a new overhead cut. The bar above Dodge shows the time left. Taps are free. Hold Slash for 0.45 seconds from idle and release for the separate MP sweep.
 
