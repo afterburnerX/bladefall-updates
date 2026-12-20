@@ -1,39 +1,35 @@
-# Sunlit Vale 0.20.0
+# Sunlit Vale 0.21.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## South Gate
+## Starlight Field
 
-Start and respawn in southern Bloomwater, just inside the town gate. The town road is closed for now. Follow the trail north across the ford to the nearest sunstone, or head northeast to compare two neighboring pools. Koi now keep a fixed size. Some ponds are quiet, others have one to three fish, and the floating flowers and pads vary.
+The freestanding arches, sunstones and their map objectives have been removed. Both entrance signs can be read up close.
 
-The northern trail enters the Dark Forest, with tall trees and hanging vines. The east and west fields have armored slimes marked by a gold shield. The first normal strike breaks their armor and the second defeats them. A charged sweep, third combo strike or Sky Vortex can defeat them in a single hit.
+Start and recover at South Gate in Bloomwater. The road back to town is closed for now. Follow the trail slightly left and north to the first timber bridge. Nine bridges cross the two streams. Starlight Field has five main bodies of water. Visit West Falls on the west edge of the field to find the large waterfall, ducklings, shore rabbits and koi. The other isolated pond is Lily Spring. Swim or wade away from the bridges.
 
-## River crossings
+Walk beside a carved stone at South Gate or at the north end of the field. Tap Read or the stone itself, or press E on desktop. Reading pauses combat. Tap again, press E or use Escape to close.
 
-All three outfits use the waist guard. Open the map to follow the rivers. Lily Spring is just west of the central crossroads.
+The small grove at the north end marks the entrance to Gloamwood. The separate marsh map is planned for later. Look for gold shield icons on armored slimes in the east and west fields. A normal hit breaks the armor. A second hit defeats them. A charged sweep, third combo strike or Sky Vortex cuts through armor in one hit.
 
-Wade through the light turquoise water with your sword drawn. You can attack, charge and dodge here. In deep water the hero stows his sword and shield automatically. Use the same movement controls to swim in eight directions, or stop to tread water. An unfinished charge is canceled without spending MP. The current slimes stay in the shallows. You can stay in deep water as long as you like and resume combat as soon as you can stand.
+You can attack, charge and dodge while wading. Keep moving into deeper water to swim in any of eight directions. Stop moving to tread water. Swimming stows your equipment and cancels a held charge without using MP. Slimes stay out of deep water. Combat and the waist guard return automatically at the shallows. There is no breath timer.
 
-## Playtest controls
+Head east from the central crossroads into the tall grass. A tap cuts a small wedge in front of you. The third combo hit and charged sweep cut a wide circle, leaving stubble until you restart. Cutting grass costs no extra MP and gives no Ultra charge.
+
+The minimap follows your position. Tap it or Map to pause and open the full chart. Tap again to close it, or use M on desktop. The white arrow shows your heading. The outfit selector is below the minimap.
 
 Tap Slash (Space or J), then tap on each gold flash. TAP 2 opens 0.55 seconds after the first strike starts. TAP 3 opens 0.65 seconds after the second starts. Both close at 1.05 seconds from the respective swing start. Pressing during WAIT breaks the chain. A late tap starts a new overhead cut. The bar above Dodge shows the time left. Taps are free. Hold Slash for 0.45 seconds from idle and release for the separate MP sweep.
 
-While injured, look for hearts after a kill. Ember slimes have a 3% chance to drop one, Tide slimes 5% and Quake slimes 7%. Walk close within 12 seconds to recover one heart.
+Defeating a slime while injured can leave a heart. Ember slimes have a 3% chance, Tide slimes 5% and Quake slimes 7%. Every kill rolls separately, including kills with Sky Vortex. Having fewer hearts does not improve the odds. Step close to a heart within 12 seconds to recover one HP. Hearts fade before disappearing. They cannot be collected during the airborne attack and disappear on knockout.
 
-Watch for the exclamation mark. Red Ember slimes pounce, blue Tide slimes shoot along a dotted line, and purple Quake slimes slam the marked area. Each hit costs one of five hearts. At zero hearts you return to South Gate with full health and keep your progress.
+Red Ember slimes crouch and leap at your last position. Blue Tide slimes back away and fire a bolt along the dotted line. Purple Quake slimes jump and slam the marked area. Move out of danger, dodge through the impact or interrupt the attacker with a sword strike.
 
-Tap Dodge or press K to dash in the direction you are moving or facing. Time it just before impact to refresh Dodge as soon as the step ends. A regular dodge recharges in 1.15 seconds. Dodging costs no MP and can interrupt recovery after a combo hit. Release any held charge before dodging.
+Tap Dodge or press K to dash in the movement direction. When standing still, you dodge along your facing direction. A dodge lasts 0.28 seconds and normally recharges in 1.15 seconds. If the attack would connect within the first 0.16 seconds of a dodge, the next dodge is ready immediately after that step. Dodging is free and unavailable while attacking or holding a charge.
 
-Defeat five slimes with slashes or sweeps to ready Sky Vortex. Tap Ultra or press F to unleash Solar Eclipse. The ground wave hits every enemy in view at activation. Ultra costs no MP. Bushes and Ultra kills do not charge it.
+Defeat five slimes with quick slashes or sweeps to ready Sky Vortex. Tap Ultra or press F. The Azure Helix rises around the hero. A solar eclipse forms behind the raised sword, expands and scatters gold sparks as the hero spins down. Sky Vortex lasts 2.66 seconds. The second ripple is visual only. The ground wave hits every enemy in view when you activate Ultra, including those at the corners. The camera stays fixed. Ultra costs no MP, and only nearby bushes are cut. Bushes and vortex kills do not charge Ultra. Unarmored slimes fall in one hit. Watch for the exclamation mark. Move aside or strike before the slime lands. A hit takes one of five hearts and pushes you back. The hero flickers during 1.55 seconds of protection. At zero hearts you return to the starting area with full health. MP, outfit and Ultra progress are preserved.
 
-The MP bar has four sections. Hold Slash for 0.45 seconds until one section turns gold, then release to spend it on a sweep. Quick slashes are free, even at zero MP. Walk over a blue crystal to refill one section. MP never refills on its own. Crystals stay on the ground when the bar is full. A collected crystal can return after 30 seconds once you are far enough away.
+Hold Slash or Space for 0.45 seconds until one MP segment turns gold. Release to sweep. Longer holds still perform a sweep. Quick slashes are free. Walk over blue crystals to refill one MP section each. There is no timed MP recovery.
 
-Drag the left pad to walk in eight directions. Push farther to run. Hold Slash and steer to walk slowly with the Blue Wind aura. Try a sweep on a berry bush. Tap the outfit name to cycle through three outfits. The sword is the only weapon in this build.
-
-Lily Spring is beside the central crossroads. Head east into the tall grass. A tap cuts a small wedge in front of you. The third combo hit and charged sweep cut a wide circle, leaving stubble until you restart. Cutting grass costs no extra MP and gives no Ultra charge.
-
-The minimap follows your position. Tap it or Map to pause and open the full chart. Tap again to close it, or use M on desktop. The white arrow shows your heading, teal diamonds mark sunstones and gold diamonds show awakened stones. The outfit selector is below the minimap.
-
-![Blue Wind charge walk](Sunlit-Vale/Vale-Combat.gif)
+Use the left pad to move and push farther to run. Tap your outfit to change clothing. Use the map to find West Falls and the trail to Gloamwood. Progress resets on launch.
