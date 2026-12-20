@@ -1,10 +1,18 @@
-# Sunlit Vale 0.28.0
+# Sunlit Vale 0.29.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.28.0
+## New in 0.29.0
+
+**Enemies finish their attacks when wounded.** Hit a Blood Copperhorn during its warning and it will still charge. A Club Goblin still slams, and a Star Lantern still fires. Only defeating the attacker stops its attack with a sword hit. Field I enemies usually fall in one strike, so try this in Field II.
+
+**Keep moving when you take damage.** There is no knockback, forced flinch or extra wait before walking, dodging, attacking or continuing a combo. Sword contact no longer pauses the swing. Look for the red flash, impact sparks, damage number and HP change. The usual dodge cooldown, sword timing, brief protection against repeated damage and knockout recovery still apply.
+
+**Treasure rewards.** The nine current chests add gold, health and mana directly without a pop-up. Future item awards can list names and quantities, then show a FOUND panel for each rare or epic item with the item's own details. No new weapon drops are active in this playtest.
+
+## Field guide
 
 **End a run at Bellbloom.** Walk through the south gate in Starlight Field I or tap **Enter Bellbloom**. Check the amounts before you choose. **Continue run** keeps everything with you. **Return to town** saves progress and deposits all carried materials and gold in the town chest. Uncollected drops disappear. Your next run starts with an empty bag, fresh enemies and an empty Ultra meter.
 
@@ -36,7 +44,7 @@ Try spending three points in Swordplay and one in Magic. With Sunder, an opening
 
 Tap the upper-right minimap, then **Field 2 pass** on the eastern edge. Follow the gold heading arrow east and walk across the stone bridge at Mill Pass. Explore the Golden Downs, the windmill, wheat fields and ruins. The north road is sealed. Choose **Field 1 bridge** on the second map and walk west to return. Cliff faces block the sides of both fields.
 
-Copperhorns, Club Goblins and Star Lanterns replace the slimes. Field I has 305 Normal encounters with 5 HP each. Field II has 355 Blood encounters with 30 HP each (six basic hits). Watch for the attack warning, then dodge a charge, move out of the slam circle or sidestep a ranged bolt. Interrupt an attack with your sword. Gloamwood remains closed.
+Copperhorns, Club Goblins and Star Lanterns replace the slimes. Field I has 305 Normal encounters with 5 HP each. Field II has 355 Blood encounters with 30 HP each (six basic hits). Watch for the attack warning, then dodge a charge, move out of the slam circle or sidestep a ranged bolt. A surviving enemy can still hit you during a combo. Gloamwood remains closed.
 
 ## Combat and recovery
 
