@@ -1,8 +1,16 @@
-# Sunlit Vale 0.18.0
+# Sunlit Vale 0.19.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
+
+## River crossings
+
+The new waist guard is available in all three outfits. Walk south from the starting crossroads for a shallow crossing. Head left and slightly up to swim under the waterfall at Lily Spring. Open the map to follow the new rivers.
+
+Wade through the light turquoise water with your sword drawn. You can attack, charge and dodge here. In deep water the hero stows his sword and shield automatically. Use the same movement controls to swim in eight directions, or stop to tread water. An unfinished charge is canceled without spending MP. The current slimes stay in the shallows. You can stay in deep water as long as you like and resume combat as soon as you can stand.
+
+## Playtest controls
 
 Tap Slash (Space or J), then tap on each gold flash. TAP 2 opens 0.55 seconds after the first strike starts. TAP 3 opens 0.65 seconds after the second starts. Both close at 1.05 seconds from the respective swing start. Pressing during WAIT breaks the chain. A late tap starts a new overhead cut. The bar above Dodge shows the time left. Taps are free. Hold Slash for 0.45 seconds from idle and release for the separate MP sweep.
 
