@@ -1,37 +1,29 @@
-# Sunlit Vale 0.37.0
+# Sunlit Vale 0.38.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.37.0
+## New in 0.38.0
 
-**Fight at close range.** When you stop within sword reach, your hero turns toward the nearest enemy with a clear path. Run in any direction. Tap the sword to turn and strike, then tap again during TAP 2 to aim the follow-up. Try turning your back on a Dewdrop, then striking. At point-blank range your hero shortens the step to avoid lunging past it.
+**A first night at the Homestead.** New characters can try a charged spin in Bellwater Reach before spending a point. Build a fire and a wooden shed, rest, check your stored supplies and open the old journal. Choose one permanent skill, then craft and equip Homespun for free. Your weapon stays equipped. Open Inventory at home to review stored materials, armor, weapons and relics. Existing characters keep their purchases and outfits.
 
-**Keep running through turns.** Sweep the joystick in a circle, then drag across the center to reverse. Ease inward to walk. Rest your thumb at the center to stop, or lift to stop immediately.
+**A woodland entrance.** Follow the right fork at Windflower Pass. The roots part once your camp is ready. Starlight Field I now meets the forest along a dirt trail. The rock beside the path opens a trail guide. Follow the path south to return home and bank your haul.
 
-**Read at your own pace.** The first fight, first wood drop, Homestead arrival, campfire and shelter each have three pages. Choose Next, Back or Got it. The game remembers your page if you close it midway. Attack taps no longer dismiss these lessons.
+**Walk or run.** New heroes walk. Choose Jackrabbit in Agility to run with a full stick. Run on land to train it. The Homestead stays at walking speed.
 
-## First camp
+**A longer sword arc.** Gale Edge follows Wide Arc in Swordplay. Train it by landing hits. Spend stored supplies at the Homestead to extend your reach. Some later recipes need materials that new characters cannot gather yet.
 
-**Make a home before opening Starlight.** The first camp needs a campfire and a wooden shed. The starter shed is a makeshift tent of lashed branches and weathered boards. These are the two plans available in Build. Existing structures stay usable and players who already reached Starlight keep access.
+**Starlight runs.** Defeated enemies in Fields I–III stay down until you bank your haul or faint, even across a restart. Enemies have a chance to drop coins and materials. When you need them, health and mana orbs can drop separately. Club Goblins in Field I have a separate chance to drop a Club. Equip it in Weapons and return safely to keep it. Common trophies no longer grant extra supplies.
 
-**Follow the lake south.** From Bellwater Reach, follow the shore past the pier and turn south through Windflower Pass. Take the south trail to the Homestead. From the Homestead, head north and take the left fork for Bellwater or the right fork for Starlight Field I.
+**Monster List.** Open Pause and choose Monster List. Filter by Basic, Elite or Boss. Only defeated enemies appear. Different tiers have their own entries. Unseen drops stay hidden. Coins and recovery orbs do not count as discoveries.
 
-**Find your first wood.** New heroes begin with no building supplies. Watch for Twiglets in the bushes at the bend in Bellwater Reach. The first one drops one wood. Walk over it to collect it. Later Twiglets have a chance to drop one wood each. The trail supplies stone.
+## First steps
 
-**Light your campfire.** Open Build, tap clear grass beside the path and tap Place when the footprint is green. The fire costs one wood. It saves your progress and sets a return point. Stand near it and tap Campfire to heal and save again. A star on the first stone in Windflower Pass lights up.
+Leave the Starwell to the northeast. Approach the glint in Dawnveil Springs to draw your sword, cross the bridge and follow the path east. In Bellwater, tap the sword to strike and tap again during the combo cue. After the first Dewdrop, use the boot to dodge. Hold the sword and release when charged to try a spin for 1 MP. Learn Spin Attack to keep using it.
 
-**Put a roof over your head.** Collect three more wood and place the shed. Leave the gold entrance marker clear. The second stone lights up. Head north, take the right fork and approach the roots. Listen for the chime as the Hero Seal parts the roots. The passage stays open.
+Gather wood from Twiglets by the lake. The first drops wood, and later ones have a chance to drop it. Head south through Windflower Pass. Build a campfire with one wood and a shed with three more. Go north from camp and turn left for more wood or right for Starlight. Field I unlocks XP and skill practice. Early tutorial pickups are still available.
 
-**Explore the smaller Homestead.** Tap Map to walk to a destination. Move the stick to cancel. Use Build and Edit to move or upgrade a structure. If you are updating a previous settlement, check the new locations of your buildings, your supplies and your doors. Lots that could not fit on the smaller plateau refund their materials.
+## Playtest
 
-## First Light
-
-Wake in the Starwell, inspect the two empty sockets and take the northeast exit. Approach the glint beside the path in Dawnveil Springs to draw the short sword. Cross the bridge and continue east. A short lesson in Bellwater Reach introduces attacks and dodging. Defeat one Dewdrop, then two more. The encounter stays cleared.
-
-**Learn special attacks through Mastery.** Finisher adds the combo spin. Learn Spin Attack in Magic before holding and releasing the sword button. Learn Sky Vortex in Magic before charging it with sword defeats. Existing purchases carry over.
-
-**Return safely.** Fainting costs carried coins and materials. Banked loot, equipment and Mastery stay safe. Before lighting the fire, a new hero wakes in the Starwell. After lighting it, you return to camp. Once you have a shed, you wake inside. Take the south gate in Starlight Field I and confirm your return to bank your haul.
-
-**Check Inventory.** Review your weapons, armor, materials and relics. The Hero Seal works automatically. Cross the east bridge in Starlight I to reach Field II and follow the north road to Field III and Gloamwood I.
+Try closing and reopening the game before confirming a skill. Check that the journal spends only one point. Try canceling a return on the forest trail before confirming it. Compare your inventory before and after banking. Revisit a cleared enemy site during a run and after returning home.
