@@ -1,16 +1,24 @@
-# Sunlit Vale 0.30.0
+# Sunlit Vale 0.31.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.30.0
+## New in 0.31.0
 
-**Read each hit.** Ivory numbers show regular damage you deal. Gold numbers with **CRIT!** mark critical hits. Red numbers with a minus sign show damage you take. The bursts start at 80% opacity and fade as they rise. Larger hits show the full number with a thousands separator. When one swing hits several enemies, nearby numbers stack so you can read each hit.
+**Choose carefully.** Every Mastery skill costs one point. Read the permanent unlock prompt, then tap **Spend 1 point** or **Cancel**. Bellbloom no longer returns points. Updating keeps your existing choices, XP and unspent points. Skills learned in 0.30 start at rank 1.
 
-**Watch the monster's HP.** A thin bar appears during combat. It sits above the monster when you approach from below and under its feet when you approach from above. It stays on the same side when you are nearly level.
+**Train through use.** Each of the 13 skills grows through ten ranks. Tap a skill to see which action counts and how close you are to the next rank. Practice continues at character level 4. Rank 2 takes five practice, rank 3 takes ten more, and rank 10 takes 225 in total.
 
-**Try a critical hit.** Learn Keen edge and Finisher, then time three taps to land a gold 9 on the third swing. With Quickstep and Riposte, dodge just before impact and land a sword strike within two seconds to see another critical. Try these in Starlight Field II, where a fresh Blood enemy has 30 HP. A charged spin deals 25 in ivory. Criticals use the existing Mastery bonuses, so the update leaves damage and timing unchanged.
+**Try Hard Hitter.** Learn Keen edge, then choose Hard Hitter in Swordplay. The first five landed sword swings raise the chance of **FANTASTIC!** from 2% to 4%. Each rank adds another two percentage points up to 20%. A swing rolls once across its targets. A success deals 2.5× base sword damage in place of a regular or critical hit. A rank 1 Keen edge hit of 6 becomes 15. Charged spins and Sky Vortex do not roll.
+
+**Read the hits.** Plain ivory numbers show regular damage. Gold **CRIT!** appears on a Riposte counter or a learned Finisher's third strike. Blue **FANTASTIC!** has violet wings and sparks. Red bursts show incoming damage. Enemy HP bars move above or below their target for visibility.
+
+**Change gear.** Tap the **three gold lines** above the minimap on dry land or **Equipment** in town. Choose Linen, Scout or Moonsteel to equip the full set, including helmet, gloves and boots. Pick a card, then tap **Equip**. Dawnblade, Ember, Frostbite, Nightfall and Wildbriar share stats and reach. Tap either arrow or the live character to turn. Both selections save on this device.
+
+**Preview the Forge.** Open Forge from Equipment or visit the Waterwheel Forge in Bellbloom. Choose a material, then tap **Fuse** for a visual preview. The example cost and attack increase are illustrative. Nothing is spent, consumed or upgraded.
+
+**Check your vitals.** Sun Crest brings navy panels, gold trim and ivory lettering to the field and menus. The thin blue MP bar sits directly under the green HP bar.
 
 ## Combat and treasure
 
@@ -24,7 +32,7 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 **End a run at Bellbloom.** Walk through the south gate in Starlight Field I or tap **Enter Bellbloom**. Check the amounts before you choose. **Continue run** keeps everything with you. **Return to town** saves progress and deposits all carried materials and gold in the town chest. Uncollected drops disappear. Your next run starts with an empty bag, fresh enemies and an empty Ultra meter.
 
-**Watch your weight.** Tap **Bag** below Mastery. Star shards weigh 1, copper horns 2 and club iron 3. Gold and instant-use orbs have no weight. Mastery multiplies carrying capacity by 1.2 per level, starting at 20. The four playtest limits are 20, 24, 29 and 35. Reassigning points keeps this benefit.
+**Watch your weight.** Tap the bag above the minimap. Star shards weigh 1, copper horns 2 and club iron 3. Gold and instant-use orbs have no weight. Mastery multiplies carrying capacity by 1.2 per level, starting at 20. The four playtest limits are 20, 24, 29 and 35.
 
 Materials go straight into the bag when they fit. If you run out of room, the item stays on the ground for 60 seconds of play. Open the bag to pause combat and use **Drop 1** to free space. Walk away and back to reclaim a dropped item. A full bag still lets you fight, gain XP and pick up coins and orbs. Older saves keep all their items, even above the limit.
 
@@ -36,17 +44,17 @@ Loose mana no longer spawns around the map. Defeated enemies have a 3%, 5% or 7%
 
 ## Mastery
 
-Tap **Mastery** below your MP diamonds. You can also open it from either map, in Bellbloom or at the Knights' Guild. Opening the tree pauses play. Pick a skill to preview it, then tap **Learn for 1 point**. Finish your current move first.
+Tap your character or the Mastery strip in the top left. You can also open it from either map, in Bellbloom or at the Knights' Guild. Opening the tree pauses play. Pick a skill to preview it, then tap **Learn for 1 point** to review your choice. Finish your current move first.
 
-You start at level 1 with one point. A Normal enemy gives 10 XP and a Blood enemy gives 15 XP. At 10, 40 and 90 total XP you gain another point, up to four for this playtest. Your XP and choices survive knockouts and app restarts on this device. In Bellbloom, use **Reassign points** and confirm to refund the whole tree for free. This keeps your level and removes any MP above your new capacity.
+You start at level 1 with one point. A Normal enemy gives 10 XP and a Blood enemy gives 15 XP. At 10, 40 and 90 total XP you gain another point, up to four for this playtest. Your XP and choices survive knockouts and app restarts on this device. A fully spent character keeps those four skills and can continue to train them.
 
 | Path | First skill | Second skill | Choose one |
 | --- | --- | --- | --- |
 | Swordplay | Keen edge raises sword hits from 5 to 6 | Finisher raises the timed third hit to 9 | Sunder deals 4 extra damage on the opening hit against a fresh enemy, or Wide arc gives the third swing 25% more reach |
 | Agility | Quickstep lowers dodge recovery from 1.15 s to 1.00 s | Riposte gives the next landed sword strike 50% more damage within 2 seconds of a perfect dodge | Keep rhythm gives an extra half second for the next combo link after a perfect dodge, or Long step increases dodge distance by 25% |
-| Magic | Awakening adds a fifth empty MP section | Reserve adds a sixth | Wide sweep adds 25% spin reach, or Quick draw shortens the hold from 0.45 s to 0.33 s |
+| Magic | Awakening adds one point of MP capacity | Reserve raises the cap to six | Wide sweep adds 25% spin reach, or Quick draw shortens the hold from 0.45 s to 0.33 s |
 
-Try spending three points in Swordplay and one in Magic. With Sunder, an opening slash deals 10 damage, one third of a fresh Blood enemy’s HP. Return to Bellbloom and switch to Agility to compare.
+Hard Hitter and Finisher can both be learned after Keen edge. At each final fork you can unlock only one of the two skills.
 
 ## Crossing into Starlight Field II
 
@@ -58,11 +66,11 @@ Copperhorns, Club Goblins and Star Lanterns replace the slimes. Field I has 305 
 
 Use the left pad to move. Push farther to run. Tap Slash for a free attack. Wait for **TAP 2** and **TAP 3** to continue the combo. The windows open 0.55 and 0.65 seconds into the preceding swings and close at 1.05 seconds by default. An early tap breaks the chain. A third strike or charged spin clears a wider circle of grass.
 
-The demo starts with 40 HP and four filled MP diamonds. Each hit costs 8 HP. Red orbs restore up to 8 HP. Blue orbs refill one empty section. Hold Slash until a diamond turns gold and release to spin for 1 MP. Quick slashes and dodging are free. A dodge in the last 0.16 seconds before impact immediately refreshes the cooldown.
+The demo starts with 40 HP and 4 MP. Each hit costs 8 HP. Red orbs restore up to 8 HP. Blue orbs refill 1 MP. Hold Slash until the sweep is ready and release to spin for 1 MP. Quick slashes and dodging are free. A dodge in the last 0.16 seconds before impact immediately refreshes the cooldown.
 
 Defeat five enemies with your sword or charged spin to ready Sky Vortex. Tap Ultra to hit every enemy in view. This costs no MP. Vortex defeats grant XP but do not recharge Ultra. Collected coins save with your bag. A knockout restores health at the field's starting point.
 
-Wade through shallow streams or keep moving to swim in deep water. Swimming stows your equipment and cancels a held charge without spending MP. Keep an eye out for the bridges, West Falls and Lily Spring.
+Wade through shallow streams or keep moving to swim in deep water. Swimming stows your weapon and cancels a held charge without spending MP. Keep an eye out for the bridges, West Falls and Lily Spring.
 
 ## Bellbloom
 
