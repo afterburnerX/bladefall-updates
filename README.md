@@ -1,12 +1,24 @@
-# Sunlit Vale 0.31.0
+# Sunlit Vale 0.32.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.31.0
+## New in 0.32.0
 
-**Choose carefully.** Every Mastery skill costs one point. Read the permanent unlock prompt, then tap **Spend 1 point** or **Cancel**. Bellbloom no longer returns points. Updating keeps your existing choices, XP and unspent points. Skills learned in 0.30 start at rank 1.
+**First Dawn.** A fresh character starts in Castaway gear on the chamber seal. Walk north through the arch, then south across the bridge in Dawnveil Springs. Enter Bellbloom through its west gate. Use the town guide to find the west gate again.
+
+**Unlock field rewards.** Enter Starlight Field I through Bellbloom’s north gate once to enable XP, practice and drops from Dawnveil enemies. Earlier saves keep their progress and already qualify.
+
+**Explore Mastery.** Drag in any direction. Pinch or tap + and − to zoom. Fit all shows all three schools. Recenter returns to your selection. Inspect a locked skill to see its prerequisite and compare current stats with the next improvement. Start in any school and learn both branches by unlocking each skill’s predecessor first.
+
+**Collect full sets.** Try Homespun for free. Bring six or more trophies back in one run to earn one binding. Deposit salvage and gold, then visit the Waterwheel Forge to craft Leafweave, Patchwork and monster armor. Blood sets need rare drops. Frost and Abyss sets are previews. Armor and sword choices stay separate. All 19 outfits use the revised eight-direction animations.
+
+**Sun Crest windows.** Look for illuminated title plates, inlaid corners and gold borders across the bag, equipment, forge, chest, maps, Mastery and dialogs. At Mill Pass, the water now ends behind the cliffs on both sides.
+
+## Combat and equipment
+
+**Choose carefully.** Every Mastery skill costs one point. Read the permanent unlock prompt, then tap **Spend 1 point** or **Cancel**. Bellbloom no longer returns points. Updating keeps your existing choices, XP and unspent points.
 
 **Train through use.** Each of the 13 skills grows through ten ranks. Tap a skill to see which action counts and how close you are to the next rank. Practice continues at character level 4. Rank 2 takes five practice, rank 3 takes ten more, and rank 10 takes 225 in total.
 
@@ -14,9 +26,9 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 **Read the hits.** Plain ivory numbers show regular damage. Gold **CRIT!** appears on a Riposte counter or a learned Finisher's third strike. Blue **FANTASTIC!** has violet wings and sparks. Red bursts show incoming damage. Enemy HP bars move above or below their target for visibility.
 
-**Change gear.** Tap the **three gold lines** above the minimap on dry land or **Equipment** in town. Choose Linen, Scout or Moonsteel to equip the full set, including helmet, gloves and boots. Pick a card, then tap **Equip**. Dawnblade, Ember, Frostbite, Nightfall and Wildbriar share stats and reach. Tap either arrow or the live character to turn. Both selections save on this device.
+**Change gear.** Tap the **three gold lines** above the minimap on dry land or **Equipment** in town. Choose a full armor set, including helmet, gloves and boots. Pick a card, then tap **Equip**. Dawnblade, Ember, Frostbite, Nightfall and Wildbriar share stats and reach. Tap either arrow or the live character to turn. Both selections save on this device.
 
-**Preview the Forge.** Open Forge from Equipment or visit the Waterwheel Forge in Bellbloom. Choose a material, then tap **Fuse** for a visual preview. The example cost and attack increase are illustrative. Nothing is spent, consumed or upgraded.
+**Preview a sword.** Open Forge, then Sword preview. Fuse shows the sword effect without spending gold. Confirmed armor crafting in Bellbloom spends the displayed materials and gold.
 
 **Check your vitals.** Sun Crest brings navy panels, gold trim and ivory lettering to the field and menus. The thin blue MP bar sits directly under the green HP bar.
 
@@ -32,7 +44,7 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 **End a run at Bellbloom.** Walk through the south gate in Starlight Field I or tap **Enter Bellbloom**. Check the amounts before you choose. **Continue run** keeps everything with you. **Return to town** saves progress and deposits all carried materials and gold in the town chest. Uncollected drops disappear. Your next run starts with an empty bag, fresh enemies and an empty Ultra meter.
 
-**Watch your weight.** Tap the bag above the minimap. Star shards weigh 1, copper horns 2 and club iron 3. Gold and instant-use orbs have no weight. Mastery multiplies carrying capacity by 1.2 per level, starting at 20. The four playtest limits are 20, 24, 29 and 35.
+**Watch your weight.** Tap the bag above the minimap. Star shards weigh 1, copper horns 2 and club iron 3. Gold and instant-use orbs have no weight. Mastery multiplies carrying capacity by 1.2 per level, starting at 20. Before armor bonuses, the four limits are 20, 24, 29 and 35.
 
 Materials go straight into the bag when they fit. If you run out of room, the item stays on the ground for 60 seconds of play. Open the bag to pause combat and use **Drop 1** to free space. Walk away and back to reclaim a dropped item. A full bag still lets you fight, gain XP and pick up coins and orbs. Older saves keep all their items, even above the limit.
 
@@ -46,15 +58,15 @@ Loose mana no longer spawns around the map. Defeated enemies have a 3%, 5% or 7%
 
 Tap your character or the Mastery strip in the top left. You can also open it from either map, in Bellbloom or at the Knights' Guild. Opening the tree pauses play. Pick a skill to preview it, then tap **Learn for 1 point** to review your choice. Finish your current move first.
 
-You start at level 1 with one point. A Normal enemy gives 10 XP and a Blood enemy gives 15 XP. At 10, 40 and 90 total XP you gain another point, up to four for this playtest. Your XP and choices survive knockouts and app restarts on this device. A fully spent character keeps those four skills and can continue to train them.
+You start at level 1 with one point. A Normal enemy gives 10 XP and a Blood enemy gives 15 XP. At 10, 40 and 90 total XP you gain another point, reaching character level 4. Earn one more point every 100 XP after 90 XP, up to 13 total at 990 XP. Your choices survive knockouts and restarts.
 
-| Path | First skill | Second skill | Choose one |
+| Path | First skill | Second skill | Later skills |
 | --- | --- | --- | --- |
 | Swordplay | Keen edge raises sword hits from 5 to 6 | Finisher raises the timed third hit to 9 | Sunder deals 4 extra damage on the opening hit against a fresh enemy, or Wide arc gives the third swing 25% more reach |
 | Agility | Quickstep lowers dodge recovery from 1.15 s to 1.00 s | Riposte gives the next landed sword strike 50% more damage within 2 seconds of a perfect dodge | Keep rhythm gives an extra half second for the next combo link after a perfect dodge, or Long step increases dodge distance by 25% |
 | Magic | Awakening adds one point of MP capacity | Reserve raises the cap to six | Wide sweep adds 25% spin reach, or Quick draw shortens the hold from 0.45 s to 0.33 s |
 
-Hard Hitter and Finisher can both be learned after Keen edge. At each final fork you can unlock only one of the two skills.
+Hard Hitter and Finisher can both be learned after Keen edge. Both sides of every fork remain available.
 
 ## Crossing into Starlight Field II
 
@@ -74,6 +86,6 @@ Wade through shallow streams or keep moving to swim in deep water. Swimming stow
 
 ## Bellbloom
 
-Walk south from the starting point or tap **Enter Bellbloom**. Confirm to bank your loot. Relaunching after confirmation brings you back to town. Explore the refreshed market, forge and training yard. Use **Town guide** to walk to a destination, or pin a location on the town map. Move the stick to stop walking automatically. Head north through the gate to return to Field I.
+Walk south from Starlight Field I or tap **Enter Bellbloom**. Confirm to bank your loot. Relaunching after confirmation brings you back to town. Explore the refreshed market, forge and training yard. Use **Town guide** to walk to a destination, or pin a location on the town map. Move the stick to stop walking automatically. Head north through the gate to return to Field I.
 
-At Starfall Cottage, rest to refill HP and MP. Tap **Loot chest** in town or open the blue chest in the cottage to check your stored items. Deposited items stay in town. Building and market sales are planned for later. Storage and Mastery save locally. Clearing app data or uninstalling removes local progress.
+At Starfall Cottage, rest to refill HP and MP. Tap **Loot chest** in town or open the blue chest in the cottage to check your stored items. Deposited items stay in town. Use stored supplies for armor crafting. Market sales are planned for later. Storage and Mastery save locally. Clearing app data or uninstalling removes local progress.
