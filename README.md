@@ -1,16 +1,28 @@
-# Sunlit Vale 0.33.0
+# Sunlit Vale 0.34.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.33.0
+## New in 0.34.0
+
+**Pull loot from ten steps away.** Everyone starts with a one-step pickup range. Learn Quickstep in Agility, then unlock Loot Magnet. Rank 1 reaches 1.9 steps. Each rank adds 0.9 steps, reaching **10 steps at rank 10**. Fresh pickups give one practice point each. Reclaiming your own dropped items gives none.
+
+**Try the range.** Wait for a drop to land, then walk toward it across open ground. Coins, trophies and usable orbs fly to you when the path is clear. Obstacles block the pull. Full HP or MP leaves the matching orb on the ground. A full bag still takes coins and usable orbs.
+
+**Check the first deposit.** Each Dewdrop now drops a Star Shard and a coin. Collect all three pairs before entering Bellbloom and check the town chest. An encounter you already cleared stays cleared.
+
+**Open Inventory.** Tap the bag in the field or choose Inventory from Equipment. Select an item in the grid to see its pixel art and details on the left. Under **Weapons** and **Armor**, try changing a full armor set while keeping your sword. Return to Equipment to see the player wearing it.
+
+**Manage your haul.** Check **Materials** for quantities and weight. In the field, use **Drop 1**, walk a little beyond your current pull range, then return within 60 seconds of play to reclaim the item. Open **Other** to inspect gold and forge supplies.
+
+## First Light
 
 **The Starwell.** A new hero wakes on a flower-covered stone bed. Climb the steps to see the empty star and crescent sockets. Their stones come later. Take the smaller sunlit exit to the northeast. The carved gate opens for you and closes behind you.
 
 **Your first sword.** Walk to the golden glint just outside the cave in Dawnveil Springs. The hero draws the blade automatically. Cross the wooden bridge and follow the path east. Existing characters keep their equipment and can visit the new areas through Bellbloom’s west gate.
 
-**Bellwater Reach.** Walk out on the pier for a view of the island. East of the pier, face the lone Dewdrop and tap the sword button. Watch for two more after the first falls. Their landing circles warn you when to move. Once cleared, the encounter stays cleared, including after a restart. Continue northeast into Bellbloom. The opening battle grants no XP, Mastery practice or drops.
+**Bellwater Reach.** Walk out on the pier for a view of the island. East of the pier, face the lone Dewdrop and tap the sword button. Watch for two more after the first falls. Their landing circles warn you when to move. Once cleared, the encounter stays cleared, including after a restart. Continue northeast into Bellbloom. The opening battle grants no XP or Mastery practice before your first visit to Starlight Field I.
 
 **Fainting and rescue.** After a collapse and brief blackout, check the run summary and tap Continue. Carried coins and materials are lost. Banked items, equipment and Mastery are safe. You recover full HP and MP. Before discovering Bellbloom, you wake at the Starwell. After discovering town, you wake in Starfall Cottage. Step outside to hear from the Mastery Knight who brought you home.
 
@@ -26,7 +38,7 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 **Choose carefully.** Every Mastery skill costs one point. Read the permanent unlock prompt, then tap **Spend 1 point** or **Cancel**. Bellbloom no longer returns points. Updating keeps your existing choices, XP and unspent points.
 
-**Train through use.** Each of the 13 skills grows through ten ranks. Tap a skill to see which action counts and how close you are to the next rank. Practice continues at character level 4. Rank 2 takes five practice, rank 3 takes ten more, and rank 10 takes 225 in total.
+**Train through use.** Each of the 14 skills grows through ten ranks. Tap a skill to see which action counts and how close you are to the next rank. Practice continues at character level 4. Rank 2 takes five practice, rank 3 takes ten more, and rank 10 takes 225 in total.
 
 **Try Hard Hitter.** Learn Keen edge, then choose Hard Hitter in Swordplay. The first five landed sword swings raise the chance of **FANTASTIC!** from 2% to 4%. Each rank adds another two percentage points up to 20%. A swing rolls once across its targets. A success deals 2.5× base sword damage in place of a regular or critical hit. A rank 1 Keen edge hit of 6 becomes 15. Charged spins and Sky Vortex do not roll.
 
@@ -52,7 +64,7 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 **Watch your weight.** Tap the bag above the minimap. Star shards weigh 1, copper horns 2 and club iron 3. Gold and instant-use orbs have no weight. Mastery multiplies carrying capacity by 1.2 per level, starting at 20. Before armor bonuses, the four limits are 20, 24, 29 and 35.
 
-Materials go straight into the bag when they fit. If you run out of room, the item stays on the ground for 60 seconds of play. Open the bag to pause combat and use **Drop 1** to free space. Walk away and back to reclaim a dropped item. A full bag still lets you fight, gain XP and pick up coins and orbs. Older saves keep all their items, even above the limit.
+Materials move into the bag when they fit and are within reach. If you run out of room, the item stays on the ground for 60 seconds of play. Open the bag to pause combat and use **Drop 1** to free space. Walk away and back to reclaim a dropped item. A full bag still lets you fight, gain XP and pick up coins and orbs. Older saves keep all their items, even above the limit.
 
 **Explore the fields.** Look for four hidden chests in Starlight I and five in the weathered ruins and grassland of Starlight II. Tap **Open** nearby or press E. Common, Rare and Epic chests each pay out once on this device. Field I holds 34 gold across its four chests and Field II holds 102. A faint glow marks opened chests. Chest gold travels in your bag until you deposit it. Health and mana rewards apply immediately, up to your maximum.
 
@@ -64,7 +76,7 @@ Loose mana no longer spawns around the map. Defeated enemies have a 3%, 5% or 7%
 
 Tap your character or the Mastery strip in the top left. You can also open it from either map, in Bellbloom or at the Knights' Guild. Opening the tree pauses play. Pick a skill to preview it, then tap **Learn for 1 point** to review your choice. Finish your current move first.
 
-You start at level 1 with one point. A Normal enemy gives 10 XP and a Blood enemy gives 15 XP. At 10, 40 and 90 total XP you gain another point, reaching character level 4. Earn one more point every 100 XP after 90 XP, up to 13 total at 990 XP. Your choices survive knockouts and restarts.
+You start at level 1 with one point. A Normal enemy gives 10 XP and a Blood enemy gives 15 XP. At 10, 40 and 90 total XP you gain another point, reaching character level 4. Earn one more point every 100 XP after 90 XP, up to 14 total at 1,090 XP. Your choices survive knockouts and restarts.
 
 | Path | First skill | Second skill | Later skills |
 | --- | --- | --- | --- |
