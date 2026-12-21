@@ -1,10 +1,18 @@
-# Sunlit Vale 0.36.0
+# Sunlit Vale 0.37.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.36.0
+## New in 0.37.0
+
+**Fight at close range.** When you stop within sword reach, your hero turns toward the nearest enemy with a clear path. Run in any direction. Tap the sword to turn and strike, then tap again during TAP 2 to aim the follow-up. Try turning your back on a Dewdrop, then striking. At point-blank range your hero shortens the step to avoid lunging past it.
+
+**Keep running through turns.** Sweep the joystick in a circle, then drag across the center to reverse. Ease inward to walk. Rest your thumb at the center to stop, or lift to stop immediately.
+
+**Read at your own pace.** The first fight, first wood drop, Homestead arrival, campfire and shelter each have three pages. Choose Next, Back or Got it. The game remembers your page if you close it midway. Attack taps no longer dismiss these lessons.
+
+## First camp
 
 **Make a home before opening Starlight.** The first camp needs a campfire and a wooden shed. The starter shed is a makeshift tent of lashed branches and weathered boards. These are the two plans available in Build. Existing structures stay usable and players who already reached Starlight keep access.
 
