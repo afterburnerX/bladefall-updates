@@ -1,14 +1,20 @@
-# Sunlit Vale 0.32.0
+# Sunlit Vale 0.33.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## New in 0.32.0
+## New in 0.33.0
 
-**First Dawn.** A fresh character starts in Castaway gear on the chamber seal. Walk north through the arch, then south across the bridge in Dawnveil Springs. Enter Bellbloom through its west gate. Use the town guide to find the west gate again.
+**The Starwell.** A new hero wakes on a flower-covered stone bed. Climb the steps to see the empty star and crescent sockets. Their stones come later. Take the smaller sunlit exit to the northeast. The carved gate opens for you and closes behind you.
 
-**Unlock field rewards.** Enter Starlight Field I through Bellbloom’s north gate once to enable XP, practice and drops from Dawnveil enemies. Earlier saves keep their progress and already qualify.
+**Your first sword.** Walk to the golden glint just outside the cave in Dawnveil Springs. The hero draws the blade automatically. Cross the wooden bridge and follow the path east. Existing characters keep their equipment and can visit the new areas through Bellbloom’s west gate.
+
+**Bellwater Reach.** Walk out on the pier for a view of the island. East of the pier, face the lone Dewdrop and tap the sword button. Watch for two more after the first falls. Their landing circles warn you when to move. Once cleared, the encounter stays cleared, including after a restart. Continue northeast into Bellbloom. The opening battle grants no XP, Mastery practice or drops.
+
+**Fainting and rescue.** After a collapse and brief blackout, check the run summary and tap Continue. Carried coins and materials are lost. Banked items, equipment and Mastery are safe. You recover full HP and MP. Before discovering Bellbloom, you wake at the Starwell. After discovering town, you wake in Starfall Cottage. Step outside to hear from the Mastery Knight who brought you home.
+
+## Exploring Sunlit Vale
 
 **Explore Mastery.** Drag in any direction. Pinch or tap + and − to zoom. Fit all shows all three schools. Recenter returns to your selection. Inspect a locked skill to see its prerequisite and compare current stats with the next improvement. Start in any school and learn both branches by unlocking each skill’s predecessor first.
 
@@ -36,7 +42,7 @@ Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
 **Enemies finish their attacks when wounded.** Hit a Blood Copperhorn during its warning and it will still charge. A Club Goblin still slams, and a Star Lantern still fires. Only defeating the attacker stops its attack with a sword hit. Field I enemies usually fall in one strike, so try this in Field II.
 
-**Keep moving when you take damage.** There is no knockback, forced flinch or extra wait before walking, dodging, attacking or continuing a combo. Sword contact no longer pauses the swing. Look for the red flash, impact sparks, damage number and HP change. The usual dodge cooldown, sword timing, brief protection against repeated damage and knockout recovery still apply.
+**Keep moving when you take damage.** There is no knockback, forced flinch or extra wait before walking, dodging, attacking or continuing a combo. Sword contact no longer pauses the swing. Look for the red flash, impact sparks, damage number and HP change. The usual dodge cooldown, sword timing and brief protection against repeated damage still apply.
 
 **Treasure rewards.** The nine current chests add gold, health and mana directly without a pop-up. Future item awards can list names and quantities, then show a FOUND panel for each rare or epic item with the item's own details. No new weapon drops are active in this playtest.
 
@@ -80,7 +86,7 @@ Use the left pad to move. Push farther to run. Tap Slash for a free attack. Wait
 
 The demo starts with 40 HP and 4 MP. Each hit costs 8 HP. Red orbs restore up to 8 HP. Blue orbs refill 1 MP. Hold Slash until the sweep is ready and release to spin for 1 MP. Quick slashes and dodging are free. A dodge in the last 0.16 seconds before impact immediately refreshes the cooldown.
 
-Defeat five enemies with your sword or charged spin to ready Sky Vortex. Tap Ultra to hit every enemy in view. This costs no MP. Vortex defeats grant XP but do not recharge Ultra. Collected coins save with your bag. A knockout restores health at the field's starting point.
+Defeat five enemies with your sword or charged spin to ready Sky Vortex. Tap Ultra to hit every enemy in view. This costs no MP. Vortex defeats grant XP but do not recharge Ultra. Collected coins save with your bag.
 
 Wade through shallow streams or keep moving to swim in deep water. Swimming stows your weapon and cancels a held charge without spending MP. Keep an eye out for the bridges, West Falls and Lily Spring.
 
