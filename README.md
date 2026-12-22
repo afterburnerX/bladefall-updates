@@ -1,39 +1,19 @@
-# Starwell Rising 0.41.0
+# Starwell Rising 0.42.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## Starwell Rising
+## What changed
 
-Look for the sapphire icon and Starwell Rising on Android. The download is still named Sunlit-Vale.apk. Tap to skip the crystal animation or use Settings to reduce title motion and control sound.
+**Watch the hero at rest.** Breathing now moves in whole pixels, with a slight delay in the hand and both feet planted. Check the face, shield and feet in Choose Save, Inventory and the field. Turn and start walking to compare the transition. Walk speed and attack timing are unchanged.
 
-Continue resumes your latest adventure. Choose Save shows three slots. Your previous character is in Slot 1. New Adventure uses an empty slot, so you can watch First Breath again without replacing your character.
-
-## Updating your game
-
-Install this APK over the previous version on the same device. Keep the game installed and its storage intact. Offline saves now use Android Keystore and a second local recovery copy. Uninstalling or clearing storage can permanently erase progress. There is no cloud restore.
-
-## Hero progression
-
-Open Pause → Hero stats → Breakdown → Level gains. Levels 2–20 pause the action to show a permanent base stat increase. Existing characters receive gains based on their XP. The first two improve attack and loot range. Reach level 20 at 7,600 XP. Mastery points stop at 17 skills.
-
-## Inventory and the Homestead
-
-An emerald E shield marks equipped gear. The gold frame follows your selection. Inspect item descriptions and potion effects. Use the armor station for forging.
-
-The cabin chest and outdoor chest share storage. Move spare weapons and armor between Carried and In chest. Equipped gear, the Short Sword and relics stay with you. During a run, your bag shows what you are carrying.
-
-Stored Stone now works across building, forging, tempering and armor crafting. Previously banked balances merge once. Bring new Stone home safely before spending it.
-
-Drag a plan or a placed building to preview its position. Move near the edges to pan. Release over the sidebar to cancel, or use Place or Apply to confirm. Visit the shack at different times to see the light change.
-
-## Exploring outdoors
-
-The clock now runs at the Homestead, in Gloamwood and on the opening trails. The Starwell stays outside the cycle. Combat buttons fade when the hero walks behind them.
-
-Spot a monster to save its silhouette and name. Defeat it to reveal its details. In Field I, the portal stays where the warning appears. Follow the arrow to the portal and then the nearest living elite in range. Portals still arrive every five active minutes, up to three per run.
+**Explore the trails.** All ten locations now draw terrain in tiles. Grass, wheat, wildflowers and the Windflower sign appear in front of or behind characters according to their positions. Starlight Fields I and II have about 30% fewer trees, with matching changes to shadows and collision.
 
 ## Playtest
 
-Check your old equipment and Stone after updating, then restart and compare again. Inspect a sighting before and after a kill. Check the clock during a level gain. Try moving a building, canceling, then confirming and reloading. Store a spare weapon outdoors and retrieve it inside.
+Stand still for several breaths, then walk and turn. Try a club and a helmet if you have them. Fight a goblin in tall grass, cross the wheat in Field II, walk through Homestead grass and pass both sides of the Windflower sign. Look for horizontal bands, gaps between tiles, hidden faces and invisible obstacles.
+
+## Updating
+
+Install over your existing copy on the same device. Keep the app and its data in place to preserve your three local saves. Look for Starwell Rising on Android. The download filename remains Sunlit-Vale.apk.
