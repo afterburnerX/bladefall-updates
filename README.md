@@ -1,8 +1,20 @@
-# Sunlit Vale 0.38.0
+# Sunlit Vale 0.39.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
+
+## New in 0.39.0
+
+**First Breath.** Start a new character to see a dream of a burning town. You wake in the Starwell with no memory of your name. Watch the opening with subtitles or tap Skip. Both routes leave you beside the bed with the same goal, “Find a way outside.” Existing characters continue their adventure.
+
+**Music on the trail.** The sanctuary theme begins after the opening. Listen for new music in Dawnveil Springs and at the Homestead, including the cabin. The first visit to Starlight plays a short introduction. The quieter loop continues across Fields I–III.
+
+**Faster pursuit.** Copperhorns, Club Goblins and Star Lanterns spot you sooner and chase faster in Starlight and Gloamwood. Watch for the 0.6-second attack warning and dodge. Attack reach and damage stay the same. The Dewdrop lesson keeps its original pace.
+
+## Playtest for 0.39.0
+
+Try skipping the opening and watching it through on separate new saves. Relaunch after waking and check that the opening stays complete. Listen for overlapping music when you leave and return to the sanctuary. Cross a Starlight boundary and listen for a restart. Approach an enemy from behind, circle a rock and back away. Check whether each follow-up attack gives you time to dodge.
 
 ## New in 0.38.0
 
