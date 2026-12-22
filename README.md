@@ -1,31 +1,38 @@
-# Starwell Rising 0.44.0
+# Starwell Rising 0.45.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## A changing Starlight
+## A bell at the forest edge
 
-Watch for ripples in the rain and follow your footprints through the snow. Wind moves the trees and grass. Snow builds up, then melts into wet ground. Cut grass grows back after two minutes.
+Head north in Starlight Field I. As you approach the tree arch for the first time, listen for a bell and watch the lights gather. You choose when to step into Gloamwood. If your hero already explored the forest or lit a shrine, look for a chance to watch or skip the scene at the Homestead.
 
-Your maps remember 14 landmarks and nine chest locations across Starlight I and II. Repair Willow Bridge for free south of West Falls to open a permanent crossing. Once you reach Starlight II, look for the one-way Mill Pass shortcut back to Starlight I.
+## Two ways into Gloamwood
 
-## Adventure records
+The tree arch now leads straight into Gloamwood I. You can still enter from Starlight Field III. The south exit takes you back to the field you came from. Visiting the forest from Field I leaves Mill Pass locked until you reach Field II.
 
-Open Pause → Adventure records to review your last 12 expeditions, personal bests, monster counts, damage avoided with perfect dodges and the loot you kept or lost. Existing Monster List counts carry over. Your expedition history starts with this update.
+Listen for The Bells Beneath the Boughs in the forest. Copperhorns, Club Goblins and Star Lanterns each have their own sounds when a strike lands.
 
-## Returning heroes
+## Mastery costs
 
-If your Level 3 or higher hero missed the Mastery Awakening, visit Homestead after finishing any return summary. Watch the scene, press Back to decide later or choose Skip to dismiss it for that hero. Watching keeps your level and rewards unchanged. The Salvage lesson follows the Forge lesson once you have a Forge Table.
+Earn one permanent point per hero level, up to 20. Each skill rank now costs points according to its tier.
 
-## Star Crystal tempering
+| Rank | Points per rank |
+| --- | --- |
+| 1–3 | 1 |
+| 4–6 | 2 |
+| 7–9 | 3 |
+| 10 | 4 |
 
-Twincrest, Club Captain and Dawnstar can drop one or two violet Star Crystals. Bring them home safely. Each tempering attempt uses one stored crystal. Success adds one attack. On failure, you keep the weapon and its current temper. The Forge Table no longer charges Stone or Star Shards for tempering.
+Your current ranks and previous spending carry over. A starting skill takes 18 points to reach rank 9 from scratch. Rank 10 is visible, but its 22-point total is beyond the current level cap for a new hero.
+
+Check prices in the field and confirm upgrades at the Homestead. Ranks 2 and up also cost stored materials and banked gold. Gale Edge now uses Stone instead of Steel. Mastery uses neither Star Shards nor Star Crystals.
 
 ## Playtest
 
-Cross Willow Bridge during rain or snow and check the water, footprints and smoothness of movement. Reopen your save and check the bridge, map pins and records. Compare the loot from a safe return with a faint. At the Forge Table, check your crystal count after cancelling and after confirming an attempt.
+Try both forest routes and check where the south exit takes you. Revisit the arch after a restart. Listen for the music to return after the bell and compare a hit with a miss. At the Homestead, check your points, materials and gold after cancelling and confirming a rank 4 upgrade.
 
 ## Updating
 
-Install over the existing app on the same device. Keep the game and its storage intact to preserve local adventures.
+Install over your existing copy on the same device. Keep the game and its storage intact to preserve local adventures.
