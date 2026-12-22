@@ -1,35 +1,39 @@
-# Sunlit Vale 0.40.0
+# Starwell Rising 0.41.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## First steps
+## Starwell Rising
 
-Leave the Starwell to the northeast. Pick up the **Short Sword** in Dawnveil Springs and check its 3 ATK in Weapons. Cross the bridge into Bellwater. Defeat one Twiglet, then two more. The first drops Wood. Try the dodge and charged spin lessons. The grove by the lake has more Twiglets.
+Look for the sapphire icon and Starwell Rising on Android. The download is still named Sunlit-Vale.apk. Tap to skip the crystal animation or use Settings to reduce title motion and control sound.
 
-At the Homestead, check stored gold, HP, MP and Mastery outside and in the shed. Tap the minimap for directions. Gather supplies, build a fire and a shed, then follow the right fork into Starlight Field I. The first visit starts with a panorama and four lessons. Try closing the game halfway through and finishing after a restart.
+Continue resumes your latest adventure. Choose Save shows three slots. Your previous character is in Slot 1. New Adventure uses an empty slot, so you can watch First Breath again without replacing your character.
 
-## Starlight Field I
+## Updating your game
 
-Watch the Starfall dial. Day and night each last seven active minutes. The last minute of daylight warns you to head home. At night enemies have double HP and deal double damage. The clock pauses in the Homestead, Starwell and Gloamwood.
+Install this APK over the previous version on the same device. Keep the game installed and its storage intact. Offline saves now use Android Keystore and a second local recovery copy. Uninstalling or clearing storage can permanently erase progress. There is no cloud restore.
 
-Every five active minutes in Field I, a portal signals an elite. Watch for Twincrest, Club Captain and Dawnstar at 5, 10 and 15 minutes. Each appears once per run. Field II pauses the timer. Banking or fainting starts a new run.
+## Hero progression
 
-If you fall, wait for the starlight to fade. Tap **Next** to review your run and **Rise Again** to return. Check that carried loot is lost once and that banked items, learned recipes and equipment survive.
+Open Pause → Hero stats → Breakdown → Level gains. Levels 2–20 pause the action to show a permanent base stat increase. Existing characters receive gains based on their XP. The first two improve attack and loot range. Reach level 20 at 7,600 XP. Mastery points stop at 17 skills.
 
-## Forging
+## Inventory and the Homestead
 
-After your first banked Starlight return or recovery, follow the Forge Table lesson. Build it with 8 Wood and 5 trail Stone. Defeat monsters to learn their recipes. The Monster List tracks the exact defeat, including elites.
+An emerald E shield marks equipped gear. The gold frame follows your selection. Inspect item descriptions and potion effects. Use the armor station for forging.
 
-Try Twigblade, Hornfang, Stonebreaker or Stargleam. A basic weapon costs five primary drops. A variation costs eight plus one different drop. Wood speeds up swings, Copper Horn adds reach, Club Goblin Stone adds knockback and Star Shard adds one maximum MP. Check that Stonebreaker uses the trophy and leaves trail Stone alone. Equip, temper and reload to check your gear. Starting clothes stay outside the armor grid.
+The cabin chest and outdoor chest share storage. Move spare weapons and armor between Carried and In chest. Equipped gear, the Short Sword and relics stay with you. During a run, your bag shows what you are carrying.
 
-## Mastery and carrying capacity
+Stored Stone now works across building, forging, tempering and armor crafting. Previously banked balances merge once. Bring new Stone home safely before spending it.
 
-Once Field I unlocks XP, basic enemies give 3 XP and elites give 15. During Starfall nights these become 4.5 and 22.5. Half points carry over after a restart. Reach level 2 at 10 XP, level 3 at 35 and level 15 at 3,325. New heroes can learn 15 of 17 skills. Existing saves keep earned points and bag capacity.
+Drag a plan or a placed building to preview its position. Move near the edges to pan. Release over the sidebar to cancel, or use Place or Apply to confirm. Visit the shack at different times to see the light change.
 
-After Loot Magnet, unlock Titan’s Burden in Agility. Deposit materials at home to practice it. Each rank adds 10% of base capacity. A fresh bag goes from 20 to 40 by rank ten, before bonuses.
+## Exploring outdoors
+
+The clock now runs at the Homestead, in Gloamwood and on the opening trails. The Starwell stays outside the cycle. Combat buttons fade when the hero walks behind them.
+
+Spot a monster to save its silhouette and name. Defeat it to reveal its details. In Field I, the portal stays where the warning appears. Follow the arrow to the portal and then the nearest living elite in range. Portals still arrive every five active minutes, up to three per run.
 
 ## Playtest
 
-Try an upgrade and a fresh character. Check the Short Sword in Weapons, the Wood lesson, the Homestead HUD and the first Field I lesson after a restart. Compare XP by day and night. Leave Field I and return between portals. Try canceling a return, then bank a full bag. Check the two kinds of Stone before and after crafting. Faint with half a point of XP and reload during recovery.
+Check your old equipment and Stone after updating, then restart and compare again. Inspect a sighting before and after a kill. Check the clock during a level gain. Try moving a building, canceling, then confirming and reloading. Store a spare weapon outdoors and retrieve it inside.
