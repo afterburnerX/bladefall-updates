@@ -1,43 +1,30 @@
-# Starwell Rising 0.43.0
+# Starwell Rising 0.44.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## Mastery at Level 3
+## A changing Starlight
 
-Your first two levels bank Mastery points. At 35 XP the action pauses for an awakening. Confirm the level gain to open the skill tree with three points on a new character. You keep existing skills and established Level 3 heroes skip the scene.
+Watch for ripples in the rain and follow your footprints through the snow. Wind moves the trees and grass. Snow builds up, then melts into wet ground. Cut grass grows back after two minutes.
 
-## Armor and loot
+Your maps remember 14 landmarks and nine chest locations across Starlight I and II. Repair Willow Bridge for free south of West Falls to open a permanent crossing. Once you reach Starlight II, look for the one-way Mill Pass shortcut back to Starlight I.
 
-Twiglets, Copperhorns, Club Goblins and Star Lanterns can drop a complete outfit or the matching weightless linen. Duplicate sets become linen. Bring materials home safely. Gold can drop alongside a basic material.
+## Adventure records
 
-- Barkhide adds 5% HP.
-- Shellback adds 10% HP. The previous Shellback set is now Heavy Shellback.
-- Goblin Scavenger adds 5% HP and 10% carrying capacity.
-- Star Apprentice adds 25% MP.
+Open Pause → Adventure records to review your last 12 expeditions, personal bests, monster counts, damage avoided with perfect dodges and the loot you kept or lost. Existing Monster List counts carry over. Your expedition history starts with this update.
 
-Craft a complete set for three matching linens, two matching basic materials and three stored gold. Switching outfits keeps your current weapon.
+## Returning heroes
 
-## At the Homestead
+If your Level 3 or higher hero missed the Mastery Awakening, visit Homestead after finishing any return summary. Watch the scene, press Back to decide later or choose Skip to dismiss it for that hero. Watching keeps your level and rewards unchanged. The Salvage lesson follows the Forge lesson once you have a Forge Table.
 
-Walk through the doorway to enter or leave. The Forge and Rest & save prompts move out of the hero’s way.
+## Star Crystal tempering
 
-Open the Forge Table to switch between Weapons and Armor. Use Materials to filter the 21 stored items. Tap a material to find matching recipes. Ready recipes appear first. View recipe selects the matching variant without spending anything. The Club still comes from drops.
-
-## Music
-
-Dawnveil Springs music continues into Bellwater Reach. Listen for uninterrupted playback across Starlight Fields I–III and when entering the cabin from the Homestead.
-
-## Weapon variations and salvage
-
-Select a starter weapon to compare four cards. The gold frame marks your choice. Check its effect and material cost before confirming.
-
-Use Weapons → Salvage to review a spare weapon and the materials you will recover. Break down permanently consumes one copy. It returns half of each ingredient rounded down, plus one Star Shard. A Club returns one Wood and one Star Shard. The last copy loses its temper upgrades without a refund. Equipped gear, the Short Sword and gear in your chest are protected.
+Twincrest, Club Captain and Dawnstar can drop one or two violet Star Crystals. Bring them home safely. Each tempering attempt uses one stored crystal. Success adds one attack. On failure, you keep the weapon and its current temper. The Forge Table no longer charges Stone or Star Shards for tempering.
 
 ## Playtest
 
-Check the level bar before and after reaching 35 XP. Try browsing recipes from Stone, then switch variants and cancel a craft. Check your stock before and after crafting, equipping, salvaging and restarting. Walk through the cabin door and listen for a break in the music.
+Cross Willow Bridge during rain or snow and check the water, footprints and smoothness of movement. Reopen your save and check the bridge, map pins and records. Compare the loot from a safe return with a faint. At the Forge Table, check your crystal count after cancelling and after confirming an attempt.
 
 ## Updating
 
