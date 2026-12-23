@@ -1,23 +1,37 @@
-# Starwell Rising 0.47.0
+# Starwell Rising 0.48.0
 
 [Download the Android playtest](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 Android 8.0 or later, ARM64 or x86-64. This is a debug-signed Unity test build.
 
-## Sunvale opening
+## Starlight I encounters
 
-The Adventure menu now opens beside the Sunvale waterfall. It shows your most recently played hero, their equipment, level, XP and location. Tap the progress panel or Hero Stats for details. Choose Save lets you switch adventures. Before you create your first save, the preview shows a Castaway with a short sword.
+Each new expedition starts with 150 ordinary enemies across nine areas. Locations and monster types vary within each area. Cleared enemies keep their usual reset rules. Portal elites spawn separately.
 
-## Try a gesture
+| Area | West | Center | East | Possible monsters |
+| --- | ---: | ---: | ---: | --- |
+| North | 11 | 12 | 14 | Club Goblin, Star Lantern |
+| Middle | 12 | 22 | 20 | Copperhorn, Club Goblin |
+| South | 12 | 17 | 30 | Copperhorn, Club Goblin |
 
-Select Practice to swing the equipped weapon. An unarmed hero gets Stretch instead. Leave the menu untouched for six seconds to see the first gesture. The hero alternates gestures every twelve seconds after that. Touch the screen to restart the timer.
+## Portal elites
 
-Replay runs the opening again. Tap once to skip it. Under Settings, switch Title motion to Reduced to keep the regular idle stance without the extra flourishes.
+| Enemy | Daytime HP | Damage per hit | Chase speed | XP |
+| --- | ---: | ---: | ---: | ---: |
+| Twincrest | 55 | 8 | 81 | 15 |
+| Club Captain | 50 | 11 | 76 | 16 |
+| Dawnstar | 50 | 12 | 58 | 14 |
+
+## Moonveil Wood
+
+Acorn Imps have 20 HP and deal 6 damage. Puffcaps have 23 HP and deal 7 damage. Graveguards have 25 HP and deal 8 damage with a shield bash or 10 with an overhead cleave. These changes apply only in Moonveil Wood.
+
+All figures above are for daylight. At night enemies have twice the effective health, deal double damage and award 50% more XP.
 
 ## Playtest
 
-Try switching between a hero carrying a weapon and one who has yet to find the first sword. Check the equipment and location before selecting Continue. On narrower phones, check that every menu label fits and that one tap skips the opening without also pressing a button.
+Start a fresh expedition and compare the north, center and south of Starlight I. Watch for the faster Twincrest and slower Dawnstar. Check your XP after each elite fight. Try the new Moonveil enemies and check how the same creatures behave in Pilgrim Steps. After banking or being rescued, return to the field and check that ordinary enemies have returned.
 
 ## Updating
 
-Install over your existing copy on the same device. Keep the game and its storage intact to preserve local adventures.
+Install over your existing copy on the same device. Keep the game and its storage intact to preserve local adventures. The new balance is built into the APK and works offline.
