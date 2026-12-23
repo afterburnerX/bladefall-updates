@@ -1,8 +1,23 @@
-# Starwell Rising 0.51.0
+# Starwell Rising 0.52.0
 
 [Download Sunlit-Vale.apk](https://raw.githubusercontent.com/afterburnerX/bladefall-updates/sunlit-vale/Sunlit-Vale/Sunlit-Vale.apk)
 
 This Android playtest supports ARM64 and x86-64 on Android 8 or newer. Install the update over your existing game on the same device. Keep the game installed and its storage intact to preserve local saves.
+
+## Stargaze
+
+The smaller gray-purple display keeps your hero, health, mana and XP together. The sky clock counts down to the next light change. At night, the field shows a warning about stronger enemies. The Homestead keeps the clock without the danger warning.
+
+Tap the portrait for your character, the chest for your bag or the small map to see the area. The menu button pauses the game. The pause screen shows your equipped hero, weapon, local weather and either carried items or camp storage. Choose Character, Monster List, Settings, Adventure records, Inventory or Hero stats. Use Resume to return to play.
+
+Gold-trimmed menus carry through save selection, equipment, crafting and progression. The main action sparkles and secondary buttons stay still. This update keeps the existing combat balance and save rules.
+
+## What to try
+
+1. Load an existing save through Choose Save. Check your location and gear.
+2. Open Inventory, equip a different weapon and check the hero and weapon name on the pause screen.
+3. Move and tap the sword to attack. Try the boot to dodge. From level 3, hold the Short Sword attack to charge Spin, then release.
+4. Check the clock after dark, enter the Homestead and try the building and forge controls.
 
 ## Keep moving as you attack
 
